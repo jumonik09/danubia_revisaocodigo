@@ -1,0 +1,2093 @@
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap");
+
+/*
+ * MEGA HAIR — Danúbia Santos Studio
+ * Estilos completos, limitados a .danubia-mega-hair.
+ * Ordem: base; navegação; conteúdo; efeitos; telas menores.
+ * Não depende do CSS da página Serviços.
+ */
+
+
+/* 1. Identidade e base */
+
+.wp-danubia-mega-hair.danubia-mega-hair {
+    --paper: #faf6f2;
+    --ink: #211c19;
+    --muted: #786b62;
+    --accent: #826653;
+    --line: #e1d4ca;
+    --nude: #eee3da;
+    width: 100%;
+    min-width: 0;
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font: 400 14px/1.85 Manrope, Arial, sans-serif;
+    container: mega-page / inline-size;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair *,
+.wp-danubia-mega-hair.danubia-mega-hair *::before,
+.wp-danubia-mega-hair.danubia-mega-hair *::after {
+    box-sizing: border-box;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair button {
+    color: inherit;
+    font: inherit;
+    cursor: pointer;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair a,
+.wp-danubia-mega-hair.danubia-mega-hair button,
+.wp-danubia-mega-hair.danubia-mega-hair summary {
+    -webkit-tap-highlight-color: transparent;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair :is(a,
+button,
+summary):focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 5px;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair main {
+    display: block;
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair .wrap {
+    width: 100%;
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 56px clamp(20px, 4vw, 32px);
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair :is(h1,
+h2,
+h3) {
+    margin: 0;
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-weight: 400;
+    line-height: 1.12;
+    letter-spacing: -.025em;
+    text-wrap: balance;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair h1 {
+    font-size: clamp(48px, 7cqi, 80px);
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair h2 {
+    font-size: clamp(32px, 4.2cqi, 44px);
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair h3 {
+    font-size: 32px;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair :is(h1,
+h2,
+h3,
+p,
+li,
+address) {
+    overflow-wrap: anywhere;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair em {
+    color: var(--accent);
+    font-weight: 400;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair p {
+    margin: 0 0 16px;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair .eyebrow {
+    margin: 0 0 18px;
+    color: var(--accent);
+    font-size: 10px;
+    font-weight: 600;
+    line-height: 1.8;
+    letter-spacing: 1.6px;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair .button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    min-height: 48px;
+    max-width: 100%;
+    padding: 13px 24px;
+    border: 1px solid var(--ink);
+    border-radius: 28px;
+    background: var(--ink);
+    color: var(--paper);
+    font-size: 12px;
+    line-height: 1.6;
+    text-align: center;
+    white-space: normal;
+    transition: background-color .2s ease, box-shadow .2s ease;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair .button>span {
+    flex-shrink: 0;
+    transition: transform .2s ease;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair .text-link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    max-width: 100%;
+    border-bottom: 1px solid #bda28f;
+    font-size: 12px;
+    overflow-wrap: anywhere;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair .skip {
+    position: absolute;
+    top: -100px;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair .skip:focus {
+    top: 8px;
+    left: 12px;
+    z-index: 100;
+    padding: 12px;
+    background: var(--paper);
+}
+
+
+/* 2. Cabeçalho e submenu Serviços */
+
+.wp-danubia-mega-hair.danubia-mega-hair header.danubia-header {
+    position: relative;
+    z-index: 30;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 32px;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair header.danubia-header .brand {
+    flex: 0 1 210px;
+    min-width: 0;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair header.danubia-header .brand img {
+    display: block;
+    width: 210px;
+    max-width: 100%;
+    height: auto;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair header.danubia-header>.button {
+    flex-shrink: 0;
+    margin: 0;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair header.danubia-header nav {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    width: auto;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair header.danubia-header nav a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 8px 0;
+    font: 400 12px/1.5 Arial, sans-serif;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair header.danubia-header nav a[aria-current] {
+    color: var(--accent);
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair .nav-services {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 2px;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair .nav-disclosure {
+    position: static;
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair .nav-disclosure summary {
+    display: grid;
+    place-items: center;
+    width: 36px;
+    min-height: 44px;
+    border-radius: 12px;
+    color: var(--accent);
+    list-style: none;
+    cursor: pointer;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair .nav-disclosure summary::-webkit-details-marker {
+    display: none;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair .nav-disclosure[open] summary .submenu-chevron {
+    transform: rotate(180deg);
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair .submenu-panel {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    z-index: 40;
+    display: flex;
+    flex-direction: column;
+    min-width: 195px;
+    padding: 8px 16px;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    background: var(--paper);
+    box-shadow: 0 12px 28px #493b3114;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair .nav-disclosure:not([open]) .submenu-panel {
+    display: none;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair .submenu-panel a {
+    width: 100%;
+    white-space: normal;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair header.danubia-header .menu {
+    position: relative;
+    display: none;
+    flex: 0 0 44px;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    border: 1px solid #cdb9a9;
+    border-radius: 50%;
+    background: transparent;
+    font-size: 0;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair .menu::before,
+.wp-danubia-mega-hair.danubia-mega-hair .menu::after {
+    content: "";
+    position: absolute;
+    top: 21px;
+    left: 12px;
+    width: 18px;
+    height: 1px;
+    background: var(--accent);
+    transform: translateY(-3px);
+    transition: transform .2s ease;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair .menu::after {
+    transform: translateY(3px);
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair .menu[aria-expanded="true"]::before {
+    transform: rotate(45deg);
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair .menu[aria-expanded="true"]::after {
+    transform: rotate(-45deg);
+}
+
+
+/* 3. Apresentação e foto única — proporção original preservada */
+
+.wp-danubia-mega-hair.danubia-mega-hair .hero {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: center;
+    gap: 48px;
+    padding-top: 36px;
+    padding-bottom: 72px;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair .hero>* {
+    min-width: 0;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair .hero .eyebrow {
+    font-size: 11px;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair .intro {
+    max-width: 43ch;
+    margin: 22px 0 0;
+    color: var(--muted);
+    font-size: 15px;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair .hero-booking {
+    margin-top: 28px;
+    min-height: 52px;
+    font-size: 13px;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair .mega-hero-photo {
+    width: 100%;
+    max-width: 520px;
+    margin: 0 auto;
+    padding: 10px;
+    border: 1px solid var(--line);
+    border-radius: 24px;
+    background: #ffffff55;
+    box-shadow: 0 10px 32px #493b3108;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair .mega-hero-photo img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    aspect-ratio: 1600 / 1189;
+    object-fit: contain;
+    border-radius: 16px;
+    transform-origin: center;
+    transition: transform .55s cubic-bezier(.2, .65, .3, 1), box-shadow .55s ease;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair .mega-hero-photo figcaption {
+    padding: 14px 5px 5px;
+    color: var(--muted);
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair .mega-hero-photo figcaption strong {
+    display: block;
+    margin-bottom: 3px;
+    color: var(--accent);
+    font-weight: 500;
+}
+
+
+/* 4. Conteúdo e etapas */
+
+.wp-danubia-mega-hair.danubia-mega-hair .section-heading {
+    margin-bottom: 30px;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair .mega-about,
+.wp-danubia-mega-hair.danubia-mega-hair .mega-care {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    gap: 56px;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair .mega-about {
+    border-top: 1px solid var(--line);
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair .mega-copy {
+    color: var(--muted);
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair .mega-copy p:last-child {
+    margin-bottom: 0;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair .mega-video-link {
+    display: flex;
+    width: fit-content;
+    margin-top: 12px;
+    text-underline-offset: 4px;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair .wrap.mega-video-feature {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: center;
+    gap: clamp(24px, 5vw, 64px);
+    width: calc(100% - 40px);
+    max-width: 1056px;
+    padding: clamp(24px, 5vw, 56px);
+    border: 1px solid rgb(239 214 198 / 14%);
+    border-radius: clamp(32px, 5vw, 56px) 18px clamp(32px, 5vw, 56px) 18px;
+    background: radial-gradient(ellipse at 16% 18%, rgb(177 129 103 / 24%), transparent 63%), linear-gradient(145deg, #564039, #46352e 75%);
+    color: var(--paper);
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair .mega-video-feature .mega-copy {
+    max-width: 34ch;
+    color: #faf1eb;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair .mega-video-feature .mega-copy p {
+    margin: 14px 0 0;
+    text-wrap: pretty;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair .mega-video-feature h2 em {
+    color: #f1dccb;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair .mega-video-feature .mega-video-booking {
+    margin-top: 20px;
+    background: var(--paper);
+    border-color: var(--paper);
+    color: var(--ink);
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair .mega-video-feature .mega-video-booking:hover {
+    background: #f1dccb;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair .mega-video-feature .mega-video-booking:focus-visible {
+    outline-color: var(--paper);
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair .mega-video-feature video {
+    display: block;
+    width: min(100%, 300px);
+    height: auto;
+    aspect-ratio: 9 / 16;
+    justify-self: center;
+    border: 1px solid rgb(239 214 198 / 20%);
+    border-radius: 16px;
+    background: var(--ink);
+    box-shadow: 0 12px 28px rgb(28 18 15 / 22%);
+    object-fit: contain;
+}
+
+@media (max-width: 600px) {
+    .wp-danubia-mega-hair.danubia-mega-hair .wrap.mega-video-feature {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair .mega-steps {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair .mega-card {
+    min-width: 0;
+    padding: 28px;
+    border: 1px solid var(--line);
+    border-radius: 24px;
+    background: #f5eee8;
+    transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair .mega-number {
+    display: block;
+    margin-bottom: 28px;
+    color: var(--accent);
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair .mega-card p {
+    margin: 16px 0 0;
+    color: var(--muted);
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair .mega-care {
+    width: calc(100% - 64px);
+    max-width: 1056px;
+    margin: 16px auto;
+    padding: 44px 36px;
+    border: 1px solid #dfcfc1;
+    border-radius: 28px;
+    background: var(--nude);
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair .mega-care p {
+    margin: 20px 0 0;
+    color: var(--muted);
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair .mega-care-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair .mega-care-list li {
+    padding: 15px 0;
+    border-bottom: 1px solid #d8c8bb;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair .mega-care-list li:first-child {
+    padding-top: 0;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair .mega-care-list li:last-child {
+    padding-bottom: 0;
+    border-bottom: 0;
+}
+
+
+/* 5. Dúvidas e convite */
+
+.wp-danubia-mega-hair.danubia-mega-hair .mega-faq {
+    display: grid;
+    grid-template-columns: .8fr 1.2fr;
+    gap: 56px;
+    padding-top: 64px;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair .mega-questions {
+    min-width: 0;
+    border-top: 1px solid var(--line);
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair .mega-faq details {
+    border-bottom: 1px solid var(--line);
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair .mega-faq summary {
+    position: relative;
+    min-height: 48px;
+    padding: 20px 32px 20px 0;
+    font-weight: 500;
+    list-style: none;
+    cursor: pointer;
+    overflow-wrap: anywhere;
+    transition: color .2s ease;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair .mega-faq summary::-webkit-details-marker {
+    display: none;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair .mega-faq summary::after {
+    content: "+";
+    position: absolute;
+    top: 16px;
+    right: 2px;
+    color: var(--accent);
+    font-size: 24px;
+    font-weight: 400;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair .mega-faq details[open] summary::after {
+    content: "−";
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair .mega-faq details[open] summary {
+    color: var(--accent);
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair .mega-faq details p {
+    margin: 0 0 22px;
+    color: var(--muted);
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair .mega-invite {
+    padding-top: 40px;
+    padding-bottom: 72px;
+    text-align: center;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair .mega-invite p:not(.eyebrow) {
+    margin: 20px 0 24px;
+    color: var(--muted);
+}
+
+
+/* 6. Contatos e rodapé */
+
+.wp-danubia-mega-hair.danubia-mega-hair .contact-grid {
+    display: grid;
+    grid-template-columns: 1.1fr .8fr 1.1fr;
+    gap: 32px;
+    padding-block: 36px;
+    border-top: 1px solid var(--line);
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair .contact-grid>* {
+    min-width: 0;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair .contact-grid .eyebrow {
+    margin-bottom: 10px;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair address {
+    color: var(--muted);
+    font-style: normal;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair footer.danubia-footer {
+    background: var(--ink);
+    color: var(--paper);
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair footer.danubia-footer .footer-brand {
+    font-size: 11px;
+    letter-spacing: 1.3px;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair footer.danubia-footer a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair footer.danubia-footer {
+    box-sizing: border-box;
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) !important;
+    align-items: center !important;
+    width: 100% !important;
+    max-width: none !important;
+    height: auto !important;
+    max-height: none !important;
+    margin: 0 !important;
+    padding: 24px clamp(22px, 4vw, 64px) !important;
+    gap: 16px 28px !important;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair footer.danubia-footer>* {
+    min-width: 0;
+    max-width: 100%;
+    grid-column: auto !important;
+    overflow-wrap: anywhere;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair footer.danubia-footer>.footer-brand {
+    justify-self: start;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair footer.danubia-footer>a {
+    justify-self: end;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair footer.danubia-footer>.footer-credits {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-self: center;
+    gap: 0;
+    margin: 0;
+    padding: 0;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair footer.danubia-footer .footer-credits>a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+    color: inherit;
+    font-size: 11px;
+    line-height: 1.5;
+    letter-spacing: 0;
+    white-space: normal;
+    text-align: center;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair footer.danubia-footer .footer-credits>.privacy-link {
+    font-size: 10px;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    text-decoration-color: #a58e7e;
+}
+
+
+/* 7. Movimento discreto, somente em dispositivos com mouse */
+
+@media (hover: hover) and (pointer: fine) {
+    .wp-danubia-mega-hair.danubia-mega-hair .button:hover {
+        background: #493b31;
+        box-shadow: 0 6px 18px #493b3110;
+    }
+    .wp-danubia-mega-hair.danubia-mega-hair .button:hover>span {
+        transform: translate(2px, -2px);
+    }
+    .wp-danubia-mega-hair.danubia-mega-hair .mega-card:hover {
+        transform: translateY(-3px);
+        border-color: #bda28f;
+        box-shadow: 0 8px 22px #493b310b;
+    }
+    .wp-danubia-mega-hair.danubia-mega-hair .mega-hero-photo:hover img {
+        transform: translateY(-2px) scale(1.012);
+        box-shadow: 0 12px 28px #493b311c;
+    }
+    .wp-danubia-mega-hair.danubia-mega-hair .mega-faq summary:hover,
+    .wp-danubia-mega-hair.danubia-mega-hair header.danubia-header nav a:hover {
+        color: var(--accent);
+    }
+    .wp-danubia-mega-hair.danubia-mega-hair .nav-disclosure summary:hover {
+        background: var(--nude);
+    }
+}
+
+
+/* 8. Telas menores e contêineres estreitos do WordPress.
+ * Media queries são fallback; container queries consideram a largura do bloco.
+ */
+
+@media (max-width: 1100px) {
+    .wp-danubia-mega-hair.danubia-mega-hair header.danubia-header {
+        flex-wrap: wrap;
+        gap: 16px;
+        padding: 16px 24px;
+    }
+    .wp-danubia-mega-hair.danubia-mega-hair header.danubia-header>.button {
+        display: none;
+    }
+    .wp-danubia-mega-hair.danubia-mega-hair header.danubia-header nav {
+        width: 100%;
+        flex-wrap: wrap;
+        order: 3;
+    }
+    .wp-danubia-mega-hair.danubia-mega-hair.is-ready header.danubia-header {
+        flex-wrap: nowrap;
+    }
+    .wp-danubia-mega-hair.danubia-mega-hair.is-ready header.danubia-header .menu {
+        display: block;
+    }
+    .wp-danubia-mega-hair.danubia-mega-hair.is-ready header.danubia-header nav:not(.open) {
+        display: none;
+    }
+    .wp-danubia-mega-hair.danubia-mega-hair.is-ready header.danubia-header nav.open {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        padding: 12px 24px 20px;
+        gap: 0;
+        border-top: 1px solid var(--line);
+        border-radius: 0 0 20px 20px;
+        background: var(--paper);
+        box-shadow: 0 12px 20px #493b3110;
+    }
+    .wp-danubia-mega-hair.danubia-mega-hair .nav-services {
+        flex-wrap: wrap;
+        width: 100%;
+    }
+    .wp-danubia-mega-hair.danubia-mega-hair .nav-disclosure[open] {
+        display: block;
+    }
+    .wp-danubia-mega-hair.danubia-mega-hair .submenu-panel {
+        position: static;
+        width: 100%;
+        flex-basis: 100%;
+        margin-bottom: 10px;
+        box-shadow: none;
+    }
+}
+
+@container mega-page (max-width: 1100px) {
+    .wp-danubia-mega-hair.danubia-mega-hair header.danubia-header {
+        flex-wrap: wrap;
+        gap: 16px;
+        padding: 16px 24px;
+    }
+    .wp-danubia-mega-hair.danubia-mega-hair header.danubia-header>.button {
+        display: none;
+    }
+    .wp-danubia-mega-hair.danubia-mega-hair header.danubia-header nav {
+        width: 100%;
+        flex-wrap: wrap;
+        order: 3;
+    }
+    .wp-danubia-mega-hair.danubia-mega-hair.is-ready header.danubia-header {
+        flex-wrap: nowrap;
+    }
+    .wp-danubia-mega-hair.danubia-mega-hair.is-ready header.danubia-header .menu {
+        display: block;
+    }
+    .wp-danubia-mega-hair.danubia-mega-hair.is-ready header.danubia-header nav:not(.open) {
+        display: none;
+    }
+    .wp-danubia-mega-hair.danubia-mega-hair.is-ready header.danubia-header nav.open {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        padding: 12px 24px 20px;
+        gap: 0;
+        border-top: 1px solid var(--line);
+        border-radius: 0 0 20px 20px;
+        background: var(--paper);
+        box-shadow: 0 12px 20px #493b3110;
+    }
+    .wp-danubia-mega-hair.danubia-mega-hair .nav-services {
+        flex-wrap: wrap;
+        width: 100%;
+    }
+    .wp-danubia-mega-hair.danubia-mega-hair .nav-disclosure[open] {
+        display: block;
+    }
+    .wp-danubia-mega-hair.danubia-mega-hair .submenu-panel {
+        position: static;
+        width: 100%;
+        flex-basis: 100%;
+        margin-bottom: 10px;
+        box-shadow: none;
+    }
+}
+
+@media (max-width: 900px) {
+    .wp-danubia-mega-hair.danubia-mega-hair .hero,
+    .wp-danubia-mega-hair.danubia-mega-hair .mega-about,
+    .wp-danubia-mega-hair.danubia-mega-hair .mega-care,
+    .wp-danubia-mega-hair.danubia-mega-hair .mega-steps,
+    .wp-danubia-mega-hair.danubia-mega-hair .mega-faq,
+    .wp-danubia-mega-hair.danubia-mega-hair .contact-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 28px;
+    }
+    .wp-danubia-mega-hair.danubia-mega-hair .mega-faq .section-heading {
+        margin-bottom: 0;
+    }
+    .wp-danubia-mega-hair.danubia-mega-hair footer.danubia-footer {
+        grid-template-columns: minmax(0, 1fr) !important;
+        justify-items: center;
+        text-align: center;
+        gap: 12px !important;
+    }
+    .wp-danubia-mega-hair.danubia-mega-hair footer.danubia-footer>* {
+        justify-self: center !important;
+    }
+}
+
+@container mega-page (max-width: 900px) {
+    .wp-danubia-mega-hair.danubia-mega-hair .hero,
+    .wp-danubia-mega-hair.danubia-mega-hair .mega-about,
+    .wp-danubia-mega-hair.danubia-mega-hair .mega-care,
+    .wp-danubia-mega-hair.danubia-mega-hair .mega-steps,
+    .wp-danubia-mega-hair.danubia-mega-hair .mega-faq,
+    .wp-danubia-mega-hair.danubia-mega-hair .contact-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 28px;
+    }
+    .wp-danubia-mega-hair.danubia-mega-hair .mega-faq .section-heading {
+        margin-bottom: 0;
+    }
+    .wp-danubia-mega-hair.danubia-mega-hair footer.danubia-footer {
+        grid-template-columns: minmax(0, 1fr) !important;
+        justify-items: center;
+        text-align: center;
+        gap: 12px !important;
+    }
+    .wp-danubia-mega-hair.danubia-mega-hair footer.danubia-footer>* {
+        justify-self: center !important;
+    }
+}
+
+@media (max-width: 600px) {
+    .wp-danubia-mega-hair.danubia-mega-hair .wrap {
+        padding: 36px 20px;
+    }
+    .wp-danubia-mega-hair.danubia-mega-hair .hero {
+        padding-top: 20px;
+        padding-bottom: 44px;
+        gap: 30px;
+    }
+    .wp-danubia-mega-hair.danubia-mega-hair .intro {
+        font-size: 14px;
+    }
+    .wp-danubia-mega-hair.danubia-mega-hair .hero-booking {
+        padding-inline: 20px;
+        gap: 12px;
+    }
+    .wp-danubia-mega-hair.danubia-mega-hair .mega-number {
+        margin-bottom: 18px;
+    }
+    .wp-danubia-mega-hair.danubia-mega-hair .mega-care {
+        width: calc(100% - 40px);
+        padding: 28px 24px;
+        border-radius: 24px;
+    }
+    .wp-danubia-mega-hair.danubia-mega-hair .mega-hero-photo {
+        padding: 8px;
+        border-radius: 22px;
+    }
+    .wp-danubia-mega-hair.danubia-mega-hair header.danubia-header {
+        padding-inline: 20px;
+        gap: 12px;
+    }
+    .wp-danubia-mega-hair.danubia-mega-hair header.danubia-header .brand {
+        flex-basis: 170px;
+        max-width: calc(100% - 56px);
+    }
+}
+
+@container mega-page (max-width: 600px) {
+    .wp-danubia-mega-hair.danubia-mega-hair .wrap {
+        padding: 36px 20px;
+    }
+    .wp-danubia-mega-hair.danubia-mega-hair .hero {
+        padding-top: 20px;
+        padding-bottom: 44px;
+        gap: 30px;
+    }
+    .wp-danubia-mega-hair.danubia-mega-hair .intro {
+        font-size: 14px;
+    }
+    .wp-danubia-mega-hair.danubia-mega-hair .hero-booking {
+        padding-inline: 20px;
+        gap: 12px;
+    }
+    .wp-danubia-mega-hair.danubia-mega-hair .mega-number {
+        margin-bottom: 18px;
+    }
+    .wp-danubia-mega-hair.danubia-mega-hair .mega-care {
+        width: calc(100% - 40px);
+        padding: 28px 24px;
+        border-radius: 24px;
+    }
+    .wp-danubia-mega-hair.danubia-mega-hair .mega-hero-photo {
+        padding: 8px;
+        border-radius: 22px;
+    }
+    .wp-danubia-mega-hair.danubia-mega-hair header.danubia-header {
+        padding-inline: 20px;
+        gap: 12px;
+    }
+    .wp-danubia-mega-hair.danubia-mega-hair header.danubia-header .brand {
+        flex-basis: 170px;
+        max-width: calc(100% - 56px);
+    }
+}
+
+
+/* CSS e JavaScript respeitam a preferência de reduzir movimentos. */
+
+@media (prefers-reduced-motion: reduce) {
+    .wp-danubia-mega-hair.danubia-mega-hair *,
+    .wp-danubia-mega-hair.danubia-mega-hair *::before,
+    .wp-danubia-mega-hair.danubia-mega-hair *::after {
+        transition: none;
+    }
+    .wp-danubia-mega-hair.danubia-mega-hair .mega-hero-photo:hover img,
+    .wp-danubia-mega-hair.danubia-mega-hair .mega-card:hover,
+    .wp-danubia-mega-hair.danubia-mega-hair .button:hover>span {
+        transform: none;
+    }
+}
+
+
+/* SERVIÇOS: texto e seta formam um único controle para abrir as opções. */
+
+.wp-danubia-mega-hair header.danubia-header nav .nav-services>.nav-disclosure>summary {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 9px;
+    width: auto;
+    min-width: 0;
+    min-height: 44px;
+    margin: 0;
+    padding: 8px 0;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    color: inherit;
+    font: 400 12px/1.5 Arial, sans-serif;
+    list-style: none;
+    cursor: pointer;
+}
+
+.wp-danubia-mega-hair header.danubia-header nav .nav-services>.nav-disclosure>summary::-webkit-details-marker {
+    display: none;
+}
+
+.wp-danubia-mega-hair header.danubia-header nav .nav-services>.nav-disclosure>summary::after {
+    content: none;
+}
+
+.wp-danubia-mega-hair header.danubia-header nav .nav-services>.nav-disclosure>summary .services-label {
+    transform: none;
+}
+
+.wp-danubia-mega-hair header.danubia-header nav .nav-services>.nav-disclosure>summary .submenu-chevron {
+    color: #826653;
+    transition: transform .2s ease;
+}
+
+.wp-danubia-mega-hair header.danubia-header nav .nav-services>.nav-disclosure[open]>summary {
+    color: #826653;
+}
+
+.wp-danubia-mega-hair header.danubia-header nav .nav-services>.nav-disclosure[open]>summary .submenu-chevron {
+    transform: rotate(180deg);
+}
+
+.wp-danubia-mega-hair header.danubia-header nav .nav-services>.nav-disclosure>summary:hover {
+    color: #826653;
+    background: transparent;
+}
+
+.wp-danubia-mega-hair header.danubia-header nav .nav-services>.nav-disclosure>summary:focus-visible {
+    outline: 2px solid #826653;
+    outline-offset: 4px;
+    border-radius: 4px;
+}
+
+@media (max-width: 1100px) {
+    .wp-danubia-mega-hair header.danubia-header nav .nav-services>.nav-disclosure {
+        width: 100%;
+    }
+    .wp-danubia-mega-hair header.danubia-header nav .nav-services>.nav-disclosure>summary {
+        width: 100%;
+        min-height: 48px;
+        justify-content: space-between;
+        font-size: 14px;
+    }
+    .wp-danubia-mega-hair header.danubia-header nav .nav-services .submenu-panel {
+        margin-top: 2px;
+        padding: 6px 16px;
+        background: #f5eee8;
+    }
+}
+
+@container mega-page (max-width: 1100px) {
+    .wp-danubia-mega-hair header.danubia-header nav .nav-services>.nav-disclosure {
+        width: 100%;
+    }
+    .wp-danubia-mega-hair header.danubia-header nav .nav-services>.nav-disclosure>summary {
+        width: 100%;
+        min-height: 48px;
+        justify-content: space-between;
+        font-size: 14px;
+    }
+    .wp-danubia-mega-hair header.danubia-header nav .nav-services .submenu-panel {
+        margin-top: 2px;
+        padding: 6px 16px;
+        background: #f5eee8;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .wp-danubia-mega-hair header.danubia-header nav .nav-services>.nav-disclosure>summary .submenu-chevron {
+        transition: none;
+    }
+}
+
+
+/* Submenu sempre vertical, inclusive em temas WordPress que usam flex nas listas. */
+
+.wp-danubia-mega-hair header.danubia-header #main-navigation .nav-disclosure[open] {
+    display: block !important;
+}
+
+.wp-danubia-mega-hair header.danubia-header #main-navigation .nav-disclosure[open]>.submenu-panel {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-auto-flow: row;
+    align-items: stretch;
+    gap: 0;
+}
+
+.wp-danubia-mega-hair header.danubia-header #main-navigation .submenu-panel>a {
+    display: flex !important;
+    align-items: center;
+    width: 100%;
+    min-width: 0;
+    min-height: 44px;
+    margin: 0;
+    float: none;
+    white-space: normal;
+}
+
+
+/* Mantém os links do submenu acionáveis, inclusive quando a página está ativa. */
+
+.wp-danubia-mega-hair header.danubia-header #main-navigation .submenu-panel>a[href] {
+    position: relative;
+    z-index: 1;
+    pointer-events: auto !important;
+    cursor: pointer !important;
+}
+
+.wp-danubia-mega-hair header.danubia-header #main-navigation .submenu-panel>a[href]:hover,
+.wp-danubia-mega-hair header.danubia-header #main-navigation .submenu-panel>a[href]:focus-visible {
+    color: #826653;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+
+/* Todos os serviços: toda a linha é um link, incluindo texto e seta. */
+
+.wp-danubia-mega-hair header.danubia-header #main-navigation .submenu-panel>a.submenu-link {
+    display: flex !important;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    width: 100%;
+    min-height: 48px;
+    padding: 12px 8px;
+    border-radius: 8px;
+    pointer-events: auto !important;
+    cursor: pointer !important;
+    text-decoration: none;
+}
+
+.wp-danubia-mega-hair header.danubia-header #main-navigation .submenu-panel>a.submenu-link>span {
+    pointer-events: none;
+}
+
+.wp-danubia-mega-hair header.danubia-header #main-navigation .submenu-panel>a.submenu-link>span:last-child {
+    flex-shrink: 0;
+    color: #826653;
+}
+
+.wp-danubia-mega-hair header.danubia-header #main-navigation .submenu-panel>a.submenu-link:hover,
+.wp-danubia-mega-hair header.danubia-header #main-navigation .submenu-panel>a.submenu-link:focus-visible {
+    background: #eee3da;
+    color: #493b31;
+}
+
+
+/* Lista completa de serviços, preservando a paleta do cabeçalho. */
+
+.wp-danubia-mega-hair header.danubia-header #main-navigation .nav-disclosure[open]>.submenu-panel {
+    display: flex !important;
+    flex-direction: column !important;
+    width: 280px;
+    max-width: calc(100vw - 40px);
+    max-height: min(70vh, 620px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+}
+
+.wp-danubia-mega-hair header.danubia-header #main-navigation .submenu-panel>a.submenu-featured {
+    color: #826653;
+    background: #eee3da;
+    font-weight: 600;
+    border-radius: 8px;
+}
+
+.wp-danubia-mega-hair header.danubia-header #main-navigation .submenu-panel>a {
+    box-sizing: border-box;
+    flex-shrink: 0;
+}
+
+.wp-danubia-mega-hair main [id] {
+    scroll-margin-top: 120px;
+}
+
+@media (max-width: 1100px) {
+    .wp-danubia-mega-hair header.danubia-header nav.open {
+        flex-direction: column !important;
+        flex-wrap: nowrap !important;
+        align-items: stretch !important;
+        max-height: calc(100dvh - 140px - env(safe-area-inset-bottom, 0px));
+        overflow-y: auto;
+        overscroll-behavior: contain;
+    }
+    .wp-danubia-mega-hair header.danubia-header #main-navigation .nav-disclosure[open]>.submenu-panel {
+        position: static;
+        box-sizing: border-box;
+        width: 100%;
+        max-width: none;
+        max-height: none;
+        overflow: visible;
+        box-shadow: none;
+    }
+    .wp-danubia-mega-hair header.danubia-header #main-navigation .submenu-chevron {
+        display: none;
+    }
+}
+
+.wp-danubia-mega-hair main [id] {
+    scroll-margin-top: 120px;
+}
+
+
+/* BEGIN SHARED HEADER */
+
+
+/* CABEÇALHO COMPARTILHADO — fonte: styles/header.css. */
+
+
+/* CABEÇALHO PADRÃO: mesma navegação em todas as páginas. */
+
+.wp-danubia-mega-hair header.danubia-header {
+    box-sizing: border-box;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 32px;
+    gap: 24px;
+    z-index: 30;
+}
+
+.wp-danubia-mega-hair header.danubia-header .brand {
+    display: block;
+    flex: 0 1 210px;
+    min-width: 0;
+}
+
+.wp-danubia-mega-hair header.danubia-header .brand img {
+    display: block;
+    width: 210px;
+    max-width: 100%;
+    height: auto;
+}
+
+.wp-danubia-mega-hair header.danubia-header nav {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    width: auto;
+    order: 0;
+}
+
+.wp-danubia-mega-hair header.danubia-header nav a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    font: 400 12px/1.5 Arial, sans-serif;
+    text-decoration: none;
+    color: inherit;
+}
+
+.wp-danubia-mega-hair header.danubia-header>.button {
+    flex: 0 0 auto;
+    margin: 0;
+    order: 0;
+}
+
+.wp-danubia-mega-hair header.danubia-header .menu {
+    display: none;
+    position: relative;
+    flex: 0 0 44px;
+    width: 44px;
+    height: 44px;
+    min-height: 44px;
+    padding: 0;
+    margin: 0 0 0 auto;
+    border: 1px solid #cdb9a9;
+    border-radius: 50%;
+    background: transparent;
+    box-shadow: none;
+    color: #493b31;
+    font-size: 0 !important;
+    line-height: 0;
+    cursor: pointer;
+}
+
+.wp-danubia-mega-hair header.danubia-header .menu::before,
+.wp-danubia-mega-hair header.danubia-header .menu::after {
+    content: "";
+    position: absolute;
+    left: 12px;
+    top: 21px;
+    width: 18px;
+    height: 1px;
+    background: currentColor;
+    transform: translateY(-3px);
+    transition: transform .2s ease;
+}
+
+.wp-danubia-mega-hair header.danubia-header .menu::after {
+    transform: translateY(3px);
+}
+
+.wp-danubia-mega-hair header.danubia-header .menu[aria-expanded="true"]::before {
+    transform: rotate(45deg);
+}
+
+.wp-danubia-mega-hair header.danubia-header .menu[aria-expanded="true"]::after {
+    transform: rotate(-45deg);
+}
+
+.wp-danubia-mega-hair header.danubia-header .menu:hover {
+    background: #eee3da;
+}
+
+.wp-danubia-mega-hair header.danubia-header .menu:focus-visible {
+    outline: 2px solid #826653;
+    outline-offset: 4px;
+}
+
+@media (max-width: 1100px) {
+    .wp-danubia-mega-hair header.danubia-header {
+        gap: 16px;
+        padding: 16px 28px;
+    }
+    .wp-danubia-mega-hair header.danubia-header .menu {
+        display: block;
+    }
+    .wp-danubia-mega-hair header.danubia-header nav,
+    .wp-danubia-mega-hair header.danubia-header nav:not(.open) {
+        display: none;
+    }
+    .wp-danubia-mega-hair header.danubia-header nav.open {
+        box-sizing: border-box;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        width: 100%;
+        max-width: none;
+        margin: 0;
+        padding: 12px 28px 20px;
+        gap: 0;
+        background: #faf6f2;
+        border-top: 1px solid #e1d4ca;
+        border-radius: 0 0 20px 20px;
+        box-shadow: 0 12px 20px #493b3110;
+    }
+    .wp-danubia-mega-hair header.danubia-header nav a {
+        padding: 10px 0;
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 600px) {
+    .wp-danubia-mega-hair header.danubia-header {
+        padding: 16px 20px;
+    }
+    .wp-danubia-mega-hair header.danubia-header>.button {
+        display: none !important;
+    }
+    .wp-danubia-mega-hair header.danubia-header .brand {
+        flex-basis: 170px;
+    }
+    .wp-danubia-mega-hair header.danubia-header .brand img {
+        width: 170px;
+    }
+    .wp-danubia-mega-hair header.danubia-header nav.open {
+        padding-inline: 20px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .wp-danubia-mega-hair header.danubia-header .menu::before,
+    .wp-danubia-mega-hair header.danubia-header .menu::after {
+        transition: none;
+    }
+}
+
+
+/* Mega hair fica dentro do submenu de Serviços. */
+
+.wp-danubia-mega-hair nav .nav-services {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 2px;
+}
+
+.wp-danubia-mega-hair nav .nav-disclosure {
+    position: static;
+    border: 0;
+    margin: 0;
+    padding: 0;
+}
+
+.wp-danubia-mega-hair nav .nav-disclosure>summary {
+    display: grid;
+    place-items: center;
+    width: 36px;
+    min-height: 44px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    cursor: pointer;
+    color: #826653;
+    border-radius: 12px;
+}
+
+.wp-danubia-mega-hair nav .nav-disclosure>summary::-webkit-details-marker {
+    display: none;
+}
+
+.wp-danubia-mega-hair nav .nav-disclosure>summary::after {
+    content: none;
+}
+
+.wp-danubia-mega-hair nav .nav-disclosure>summary:hover {
+    background: #eee3da;
+}
+
+.wp-danubia-mega-hair nav .nav-disclosure>summary:focus-visible {
+    outline: 2px solid #826653;
+    outline-offset: 2px;
+}
+
+.wp-danubia-mega-hair nav .nav-disclosure[open]>summary .submenu-chevron {
+    transform: rotate(180deg);
+}
+
+.wp-danubia-mega-hair nav .nav-disclosure .submenu-panel {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    z-index: 50;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    min-width: 195px;
+    padding: 10px 16px;
+    gap: 0;
+    background: #faf6f2;
+    border: 1px solid #e1d4ca;
+    border-radius: 14px;
+    box-shadow: 0 12px 28px #493b3114;
+}
+
+.wp-danubia-mega-hair nav .nav-disclosure:not([open]) .submenu-panel {
+    display: none;
+}
+
+.wp-danubia-mega-hair nav .nav-disclosure .submenu-panel a {
+    width: 100%;
+    min-height: 44px;
+    padding: 10px 0;
+    white-space: nowrap;
+}
+
+.wp-danubia-mega-hair nav .nav-disclosure .submenu-panel a:hover {
+    color: #826653;
+}
+
+@media (max-width: 1100px) {
+    .wp-danubia-mega-hair nav .nav-services {
+        flex-wrap: wrap;
+        width: 100%;
+    }
+    .wp-danubia-mega-hair nav .nav-disclosure[open] {
+        display: block;
+    }
+    .wp-danubia-mega-hair nav .nav-disclosure .submenu-panel {
+        position: static;
+        flex-basis: 100%;
+        width: 100%;
+        min-width: 0;
+        margin-bottom: 10px;
+        padding: 4px 16px;
+        box-shadow: none;
+        border-radius: 12px;
+    }
+}
+
+
+/* SERVIÇOS: texto e seta formam um único controle para abrir as opções. */
+
+.wp-danubia-mega-hair header.danubia-header nav .nav-services>.nav-disclosure>summary {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 9px;
+    width: auto;
+    min-width: 0;
+    min-height: 44px;
+    margin: 0;
+    padding: 8px 0;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    color: inherit;
+    font: 400 12px/1.5 Arial, sans-serif;
+    list-style: none;
+    cursor: pointer;
+}
+
+.wp-danubia-mega-hair header.danubia-header nav .nav-services>.nav-disclosure>summary::-webkit-details-marker {
+    display: none;
+}
+
+.wp-danubia-mega-hair header.danubia-header nav .nav-services>.nav-disclosure>summary::after {
+    content: none;
+}
+
+.wp-danubia-mega-hair header.danubia-header nav .nav-services>.nav-disclosure>summary .services-label {
+    transform: none;
+}
+
+.wp-danubia-mega-hair header.danubia-header nav .nav-services>.nav-disclosure>summary .submenu-chevron {
+    color: #826653;
+    transition: transform .2s ease;
+}
+
+.wp-danubia-mega-hair header.danubia-header nav .nav-services>.nav-disclosure[open]>summary {
+    color: #826653;
+}
+
+.wp-danubia-mega-hair header.danubia-header nav .nav-services>.nav-disclosure[open]>summary .submenu-chevron {
+    transform: rotate(180deg);
+}
+
+.wp-danubia-mega-hair header.danubia-header nav .nav-services>.nav-disclosure>summary:hover {
+    color: #826653;
+    background: transparent;
+}
+
+.wp-danubia-mega-hair header.danubia-header nav .nav-services>.nav-disclosure>summary:focus-visible {
+    outline: 2px solid #826653;
+    outline-offset: 4px;
+    border-radius: 4px;
+}
+
+@media (max-width: 1100px) {
+    .wp-danubia-mega-hair header.danubia-header nav .nav-services>.nav-disclosure {
+        width: 100%;
+    }
+    .wp-danubia-mega-hair header.danubia-header nav .nav-services>.nav-disclosure>summary {
+        width: 100%;
+        min-height: 48px;
+        justify-content: space-between;
+        font-size: 14px;
+    }
+    .wp-danubia-mega-hair header.danubia-header nav .nav-services .submenu-panel {
+        margin-top: 2px;
+        padding: 6px 16px;
+        background: #f5eee8;
+    }
+}
+
+@container mega-page (max-width: 1100px) {
+    .wp-danubia-mega-hair header.danubia-header nav .nav-services>.nav-disclosure {
+        width: 100%;
+    }
+    .wp-danubia-mega-hair header.danubia-header nav .nav-services>.nav-disclosure>summary {
+        width: 100%;
+        min-height: 48px;
+        justify-content: space-between;
+        font-size: 14px;
+    }
+    .wp-danubia-mega-hair header.danubia-header nav .nav-services .submenu-panel {
+        margin-top: 2px;
+        padding: 6px 16px;
+        background: #f5eee8;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .wp-danubia-mega-hair header.danubia-header nav .nav-services>.nav-disclosure>summary .submenu-chevron {
+        transition: none;
+    }
+}
+
+
+/* Submenu sempre vertical, inclusive em temas WordPress que usam flex nas listas. */
+
+.wp-danubia-mega-hair header.danubia-header #main-navigation .nav-disclosure[open] {
+    display: block !important;
+}
+
+.wp-danubia-mega-hair header.danubia-header #main-navigation .nav-disclosure[open]>.submenu-panel {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-auto-flow: row;
+    align-items: stretch;
+    gap: 0;
+}
+
+.wp-danubia-mega-hair header.danubia-header #main-navigation .submenu-panel>a {
+    display: flex !important;
+    align-items: center;
+    width: 100%;
+    min-width: 0;
+    min-height: 44px;
+    margin: 0;
+    float: none;
+    white-space: normal;
+}
+
+
+/* Mantém os links do submenu acionáveis, inclusive quando a página está ativa. */
+
+.wp-danubia-mega-hair header.danubia-header #main-navigation .submenu-panel>a[href] {
+    position: relative;
+    z-index: 1;
+    pointer-events: auto !important;
+    cursor: pointer !important;
+}
+
+.wp-danubia-mega-hair header.danubia-header #main-navigation .submenu-panel>a[href]:hover,
+.wp-danubia-mega-hair header.danubia-header #main-navigation .submenu-panel>a[href]:focus-visible {
+    color: #826653;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+
+/* Todos os serviços: toda a linha é um link, incluindo texto e seta. */
+
+.wp-danubia-mega-hair header.danubia-header #main-navigation .submenu-panel>a.submenu-link {
+    display: flex !important;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    width: 100%;
+    min-height: 48px;
+    padding: 12px 8px;
+    border-radius: 8px;
+    pointer-events: auto !important;
+    cursor: pointer !important;
+    text-decoration: none;
+}
+
+.wp-danubia-mega-hair header.danubia-header #main-navigation .submenu-panel>a.submenu-link>span {
+    pointer-events: none;
+}
+
+.wp-danubia-mega-hair header.danubia-header #main-navigation .submenu-panel>a.submenu-link>span:last-child {
+    flex-shrink: 0;
+    color: #826653;
+}
+
+.wp-danubia-mega-hair header.danubia-header #main-navigation .submenu-panel>a.submenu-link:hover,
+.wp-danubia-mega-hair header.danubia-header #main-navigation .submenu-panel>a.submenu-link:focus-visible {
+    background: #eee3da;
+    color: #493b31;
+}
+
+
+/* Lista completa de serviços, preservando a paleta do cabeçalho. */
+
+.wp-danubia-mega-hair header.danubia-header #main-navigation .nav-disclosure[open]>.submenu-panel {
+    display: flex !important;
+    flex-direction: column !important;
+    width: 280px;
+    max-width: calc(100vw - 40px);
+    max-height: min(70vh, 620px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+}
+
+.wp-danubia-mega-hair header.danubia-header #main-navigation .submenu-panel>a.submenu-featured {
+    color: #826653;
+    background: #eee3da;
+    font-weight: 600;
+    border-radius: 8px;
+}
+
+.wp-danubia-mega-hair header.danubia-header #main-navigation .submenu-panel>a {
+    box-sizing: border-box;
+    flex-shrink: 0;
+}
+
+.wp-danubia-mega-hair main [id] {
+    scroll-margin-top: 120px;
+}
+
+@media (max-width: 1100px) {
+    .wp-danubia-mega-hair header.danubia-header nav.open {
+        flex-direction: column !important;
+        flex-wrap: nowrap !important;
+        align-items: stretch !important;
+        max-height: calc(100dvh - 140px - env(safe-area-inset-bottom, 0px));
+        overflow-y: auto;
+        overscroll-behavior: contain;
+    }
+    .wp-danubia-mega-hair header.danubia-header #main-navigation .nav-disclosure[open]>.submenu-panel {
+        position: static;
+        box-sizing: border-box;
+        width: 100%;
+        max-width: none;
+        max-height: none;
+        overflow: visible;
+        box-shadow: none;
+    }
+    .wp-danubia-mega-hair header.danubia-header #main-navigation .submenu-chevron {
+        display: none;
+    }
+}
+
+
+/* HEADER HOME UNIFICADO: aplicar por último em todas as páginas. */
+
+.wp-danubia-mega-hair header.danubia-header {
+    background: #f8f1eb;
+    color: #191715;
+    font: 400 14px/1.8 "Manrope", Arial, sans-serif;
+    box-shadow: 0 8px 20px -16px #442d1f3d;
+    border: 0;
+    border-radius: 0;
+}
+
+.wp-danubia-mega-hair header.danubia-header,
+.wp-danubia-mega-hair header.danubia-header * {
+    box-sizing: border-box;
+}
+
+.wp-danubia-mega-hair header.danubia-header .brand {
+    padding: 0;
+    margin: 0;
+    border: 0;
+}
+
+.wp-danubia-mega-hair header.danubia-header .brand img {
+    height: auto;
+    max-height: none;
+    object-fit: contain;
+}
+
+.wp-danubia-mega-hair header.danubia-header nav {
+    margin: 0;
+    padding: 0;
+    color: #191715;
+}
+
+.wp-danubia-mega-hair header.danubia-header nav a {
+    letter-spacing: normal;
+    text-transform: none;
+    text-decoration: none;
+    opacity: 1;
+}
+
+.wp-danubia-mega-hair header.danubia-header nav a[aria-current] {
+    pointer-events: auto;
+}
+
+.wp-danubia-mega-hair header.danubia-header>a.button.small {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 12px 18px;
+    gap: 16px;
+    border: 1px solid #191715;
+    border-radius: 12px;
+    background: #191715;
+    color: #f8f1eb;
+    font: 400 12px/1.5 "Manrope", Arial, sans-serif;
+    letter-spacing: normal;
+    text-transform: none;
+    text-decoration: none;
+    white-space: nowrap;
+    box-shadow: none;
+}
+
+.wp-danubia-mega-hair header.danubia-header>a.button.small:hover {
+    background: #39302a;
+}
+
+.wp-danubia-mega-hair header.danubia-header>a.button.small span {
+    font-size: 21px;
+    line-height: 1;
+}
+
+.wp-danubia-mega-hair header.danubia-header #main-navigation .services-label {
+    font: inherit;
+}
+
+.wp-danubia-mega-hair header.danubia-header #main-navigation .submenu-panel a {
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.wp-danubia-mega-hair header.danubia-header #main-navigation .nav-disclosure:not([open])>.submenu-panel {
+    display: none !important;
+}
+
+@media (max-width: 1100px) {
+    .wp-danubia-mega-hair header.danubia-header #main-navigation .submenu-panel a {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 600px) {
+    .wp-danubia-mega-hair header.danubia-header>a.button.small {
+        display: none !important;
+    }
+}
+
+
+/* Base tipográfica da navegação igual à Home. */
+
+.wp-danubia-mega-hair header.danubia-header #main-navigation .submenu-chevron {
+    font-size: 9px;
+    line-height: 1.8;
+}
+
+.wp-danubia-mega-hair header.danubia-header nav {
+    font: 400 12px/1.8 "Manrope", Arial, sans-serif;
+    background: transparent;
+    border-radius: 0;
+}
+
+@media (max-width: 1100px) {
+    .wp-danubia-mega-hair header.danubia-header nav:not(.open) {
+        background: #f8f1eb;
+        border-radius: 0 0 18px 18px;
+    }
+}
+
+
+/* Serviços navega ao clicar no texto e mantém o submenu por hover. */
+
+.wp-danubia-mega-hair header.danubia-header #main-navigation summary>a.services-label {
+    display: inline-flex;
+    min-height: 0;
+    padding: 0;
+    color: inherit;
+    font: inherit;
+    pointer-events: auto !important;
+    cursor: pointer;
+}
+
+
+/* END SHARED HEADER */
+
+
+/* Detalhes de leitura, navegação e acabamento */
+
+.wp-danubia-mega-hair header.danubia-header nav a[aria-current="page"] {
+    text-decoration: underline;
+    text-decoration-color: #a77259;
+    text-underline-offset: .38em;
+    text-decoration-thickness: 1.5px;
+}
+
+.wp-danubia-mega-hair :is(a,
+button,
+summary,
+video):focus-visible {
+    outline: 3px solid #864d37;
+    outline-offset: 3px;
+    box-shadow: 0 0 0 3px #fffaf4;
+}
+
+.wp-danubia-mega-hair main :is(h1,
+h2) {
+    text-wrap: balance;
+}
+
+.wp-danubia-mega-hair main p {
+    text-wrap: pretty;
+}
+
+.wp-danubia-mega-hair main .button:hover {
+    background-color: #704333;
+    color: #fffaf5;
+}
+
+.wp-danubia-mega-hair main [id] {
+    scroll-margin-top: 1.5rem;
+}
+
+.wp-danubia-mega-hair .mega-faq details[open] {
+    background: #f3e5db;
+    box-shadow: 0 0 0 8px #f3e5db;
+}
+
+.wp-danubia-mega-hair .mega-faq details[open] summary {
+    color: #703f2d;
+}
+
+.wp-danubia-mega-hair .mega-faq summary {
+    min-height: 44px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .wp-danubia-mega-hair {
+        scroll-behavior: auto;
+    }
+    .wp-danubia-mega-hair * {
+        transition-duration: 0s !important;
+        animation-duration: 0s !important;
+    }
+}
+
+
+/* MEGA HAIR — acabamento e largura total, sem alterar a identidade visual. */
+
+
+/* Somente os ancestrais da página personalizada; não modifica outras páginas. */
+
+body:has(.wp-danubia-mega-hair) :is(#page,
+#content,
+.site-content,
+.ast-container,
+#primary,
+.site-main,
+.ast-article-single,
+.entry-content,
+.elementor,
+.elementor-section,
+.elementor-container,
+.elementor-column,
+.elementor-widget-wrap,
+.e-con,
+.e-con-inner,
+.elementor-widget-html,
+.elementor-widget-container):has(.wp-danubia-mega-hair) {
+    box-sizing: border-box;
+    width: 100% !important;
+    max-width: none !important;
+    min-width: 0;
+    margin: 0 !important;
+    padding: 0 !important;
+    height: auto !important;
+    max-height: none !important;
+    --content-width: 100%;
+    --container-max-width: 100%;
+    --width: 100%;
+    --padding-left: 0px;
+    --padding-right: 0px;
+    --padding-top: 0px;
+    --padding-bottom: 0px;
+    --gap: 0px;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair {
+    box-sizing: border-box;
+    width: 100% !important;
+    max-width: none !important;
+    height: auto !important;
+    max-height: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    --mega-gutter: clamp(20px, 4vw, 64px);
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair>main#conteudo {
+    display: block;
+    width: 100%;
+    max-width: none;
+    height: auto !important;
+    max-height: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: visible;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair>main>.wrap {
+    max-width: 1280px;
+    padding-inline: var(--mega-gutter);
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair>main> :is(.mega-video-feature,
+.mega-care) {
+    width: calc(100% - 2 * var(--mega-gutter));
+    max-width: 1152px;
+    padding-inline: clamp(24px, 4vw, 56px);
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair .mega-video-feature video {
+    display: block;
+    width: min(100%, 320px);
+    max-width: 100%;
+    height: auto;
+    aspect-ratio: 9 / 16;
+    object-fit: contain;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair .mega-hero-photo {
+    max-width: 560px;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair .mega-hero-photo picture {
+    display: block;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair .mega-steps {
+    align-items: stretch;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair .mega-steps>.mega-card {
+    height: 100%;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair .mega-invite {
+    padding-block: 40px 48px;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair>main>.contact-grid {
+    width: 100%;
+    max-width: none;
+    margin: 0 !important;
+    padding: 32px max(var(--mega-gutter), calc((100% - 1152px) / 2)) 24px;
+    border-radius: 28px 28px 0 0;
+    background: var(--nude);
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair>footer.danubia-footer {
+    width: 100% !important;
+    max-width: none !important;
+    height: auto !important;
+    max-height: none !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    border-radius: 0;
+    overflow: visible !important;
+    position: relative;
+    inset: auto;
+}
+
+.wp-danubia-mega-hair.danubia-mega-hair>footer.danubia-footer>* {
+    max-width: 100%;
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+
+@media (min-width: 901px) {
+    .wp-danubia-mega-hair.danubia-mega-hair>main>.wrap:not(.mega-video-feature):not(.mega-care):not(.contact-grid) {
+        padding-block: 44px;
+    }
+    .wp-danubia-mega-hair.danubia-mega-hair>main>.hero {
+        padding-top: 36px;
+        padding-bottom: 52px;
+    }
+}
+
+@media (max-width: 600px) {
+    .wp-danubia-mega-hair.danubia-mega-hair>main>.contact-grid {
+        padding: 26px 20px 24px;
+        border-radius: 22px 22px 0 0;
+    }
+    .wp-danubia-mega-hair.danubia-mega-hair>main>.mega-invite {
+        padding-block: 32px;
+    }
+}
+
+@container mega-page (max-width: 600px) {
+    .wp-danubia-mega-hair.danubia-mega-hair>main>.mega-video-feature {
+        grid-template-columns: minmax(0, 1fr);
+    }
+    .wp-danubia-mega-hair.danubia-mega-hair>main>.contact-grid {
+        padding: 26px 20px 24px;
+        border-radius: 22px 22px 0 0;
+    }
+}
+
+.wp-danubia-mega-hair #mega-video-title {
+    color: #fffaf4 !important;
+}

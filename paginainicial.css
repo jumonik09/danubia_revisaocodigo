@@ -1,0 +1,2222 @@
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap");
+.wp-danubia-home {
+    --paper: #f8f1eb;
+    --ink: #191715;
+    --muted: #71645d;
+    --accent: #826653;
+    --line: #decec2;
+    --panel: #ede2d9;
+    --gutter: clamp(20px, 5vw, 80px);
+    --content: 1280px;
+}
+
+.wp-danubia-home * {
+    box-sizing: border-box;
+}
+
+.wp-danubia-home {
+    scroll-behavior: smooth;
+    scroll-padding-top: 24px;
+}
+
+.wp-danubia-home {
+    margin: 0;
+    color: var(--ink);
+    background: var(--paper);
+    font: 14px/1.8 "Manrope", sans-serif;
+}
+
+.wp-danubia-home a {
+    color: inherit;
+    text-decoration: none;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.wp-danubia-home button {
+    font: inherit;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.wp-danubia-home button:disabled {
+    cursor: default;
+}
+
+.wp-danubia-home img {
+    display: block;
+    max-width: 100%;
+}
+
+.wp-danubia-home svg {
+    display: block;
+}
+
+.wp-danubia-home :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 5px;
+}
+
+.wp-danubia-home h1,
+.wp-danubia-home h2,
+.wp-danubia-home h3 {
+    margin: 0;
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-weight: 400;
+    line-height: 1.08;
+}
+
+.wp-danubia-home h1 {
+    font-size: clamp(48px, 5.2vw, 76px);
+    letter-spacing: -1.8px;
+}
+
+.wp-danubia-home h2 {
+    font-size: clamp(40px, 4.4vw, 60px);
+    letter-spacing: -1px;
+}
+
+.wp-danubia-home h3 {
+    font-size: clamp(30px, 3vw, 42px);
+    letter-spacing: -0.5px;
+}
+
+.wp-danubia-home em {
+    color: var(--accent);
+    font-weight: 400;
+}
+
+.wp-danubia-home p {
+    margin: 0 0 20px;
+}
+
+.wp-danubia-home header {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 22px var(--gutter);
+    background: var(--paper);
+    box-shadow: 0 8px 20px -16px #442d1f3d;
+    z-index: 10;
+}
+
+.wp-danubia-home .brand {
+    flex-shrink: 0;
+}
+
+.wp-danubia-home .brand-name {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.wp-danubia-home .brand-name strong {
+    font: 400 32px/1.05 "Cormorant Garamond", Georgia, serif;
+    letter-spacing: -0.5px;
+    white-space: nowrap;
+}
+
+.wp-danubia-home .brand-name>span {
+    font-size: 8px;
+    letter-spacing: 2px;
+}
+
+.wp-danubia-home nav {
+    display: flex;
+    align-items: center;
+    gap: clamp(16px, 2vw, 30px);
+    font-size: 12px;
+}
+
+.wp-danubia-home nav a {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    min-height: 44px;
+    white-space: nowrap;
+}
+
+.wp-danubia-home nav a:hover {
+    color: var(--accent);
+}
+
+.wp-danubia-home nav span {
+    font-size: 9px;
+}
+
+.wp-danubia-home .button {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+    min-height: 50px;
+    padding: 14px 24px;
+    background: var(--ink);
+    color: var(--paper);
+    border: 1px solid var(--ink);
+    border-radius: 12px;
+    font-size: 12px;
+    line-height: 1.5;
+    transition: background-color 0.2s, box-shadow 0.2s;
+}
+
+.wp-danubia-home .button:hover {
+    background: #39302a;
+    box-shadow: 0 4px 12px #17151412;
+}
+
+.wp-danubia-home .button span {
+    font-size: 21px;
+    line-height: 1;
+}
+
+.wp-danubia-home .button.small {
+    padding: 12px 18px;
+    min-height: 44px;
+    gap: 16px;
+    white-space: nowrap;
+}
+
+.wp-danubia-home .menu {
+    display: none;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    flex-shrink: 0;
+    padding: 0;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: transparent;
+    color: var(--ink);
+    font-size: 22px;
+}
+
+.wp-danubia-home main>section>* {
+    min-width: 0;
+}
+
+.wp-danubia-home .section {
+    max-width: var(--content);
+    margin-inline: auto;
+    padding: 88px var(--gutter);
+}
+
+.wp-danubia-home .hero {
+    position: relative;
+    isolation: isolate;
+    margin: auto;
+    padding: 40px max(var(--gutter), calc((100% - var(--content)) / 2 + var(--gutter))) 64px;
+    overflow: hidden;
+    background: radial-gradient(ellipse at 24% 24%, rgb(180 132 105 / 15%), transparent 60%), radial-gradient(ellipse at 88% 95%, rgb(26 17 14 / 25%), transparent 58%), #46352e;
+    color: var(--paper);
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: center;
+    gap: clamp(32px, 5vw, 72px);
+}
+
+.wp-danubia-home .hero::after {
+    position: absolute;
+    z-index: 1;
+    inset: auto -2% -1px;
+    height: clamp(12px, 2vw, 26px);
+    border-radius: 50% 50% 0 0 / 100% 100% 0 0;
+    background: var(--paper);
+    pointer-events: none;
+    content: "";
+}
+
+.wp-danubia-home .hero-copy {
+    position: relative;
+    z-index: 1;
+    width: min(100%, 520px);
+    justify-self: center;
+    padding: 16px 0;
+}
+
+.wp-danubia-home .hero h1 {
+    font-size: clamp(44px, 5.8vw, 80px);
+    line-height: 1.02;
+}
+
+.wp-danubia-home .hero h1 em {
+    color: #f1dccb;
+}
+
+.wp-danubia-home .eyebrow {
+    display: block;
+    margin: 0 0 22px;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1.7px;
+    line-height: 1.7;
+}
+
+.wp-danubia-home .hero .eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.wp-danubia-home .dash {
+    width: 24px;
+    height: 1px;
+    background: var(--accent);
+    flex-shrink: 0;
+}
+
+.wp-danubia-home .hero .dash {
+    background: #d9bbab;
+}
+
+.wp-danubia-home .intro {
+    max-width: 340px;
+    color: var(--muted);
+    font-size: 15px;
+    margin: 26px 0;
+}
+
+.wp-danubia-home .hero .intro {
+    max-width: 39ch;
+    margin-block: 22px 26px;
+    text-wrap: pretty;
+    color: inherit;
+}
+
+.wp-danubia-home .hero .button {
+    background: var(--paper);
+    color: var(--ink);
+}
+
+.wp-danubia-home .hero .button:hover {
+    background: #f1dccb;
+}
+
+.wp-danubia-home .text-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 20px;
+    max-width: 100%;
+    min-height: 44px;
+    border-bottom: 1px solid #b69a86;
+    font-size: 12px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.wp-danubia-home .text-link span {
+    flex-shrink: 0;
+}
+
+.wp-danubia-home .text-link:hover {
+    color: var(--accent);
+}
+
+.wp-danubia-home .hero .text-link {
+    display: flex;
+    width: fit-content;
+    margin-top: 14px;
+}
+
+.wp-danubia-home .hero .text-link:hover {
+    color: #f1dccb;
+}
+
+.wp-danubia-home .hero-presentation {
+    position: relative;
+    isolation: isolate;
+    width: 100%;
+    justify-self: center;
+    margin: 0;
+    text-align: center;
+}
+
+.wp-danubia-home .hero-presentation::before {
+    position: absolute;
+    z-index: -1;
+    inset: -36px -56px;
+    background: radial-gradient(ellipse, #b4846955, transparent 70%);
+    filter: blur(28px) brightness(0.65) saturate(0.75);
+    opacity: 0.45;
+    mask-image: radial-gradient(ellipse, #000 27%, transparent 74%);
+    pointer-events: none;
+    content: "";
+}
+
+.wp-danubia-home .hero-media {
+    display: block;
+    width: min(100%, 380px);
+    width: min(100%, 380px, 43svh);
+    min-width: 0;
+    margin-inline: auto;
+    aspect-ratio: 9/16;
+    object-fit: contain;
+    background: #e9ddd3;
+    border-radius: 12px;
+    box-shadow: 0 12px 32px rgb(76 53 40 / 12%);
+}
+
+.wp-danubia-home .hero-video-credit {
+    margin-top: 4px;
+    color: #b6a398;
+    font-size: 9px;
+    line-height: 1.5;
+}
+
+.wp-danubia-home .about {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: clamp(36px, 7vw, 96px);
+    align-items: center;
+}
+
+.wp-danubia-home .about-photo {
+    position: relative;
+}
+
+.wp-danubia-home .about-photo img {
+    width: 100%;
+    height: 490px;
+    object-fit: cover;
+    border-radius: 32px 12px 32px 12px;
+}
+
+.wp-danubia-home .photo-label {
+    position: absolute;
+    left: 22px;
+    bottom: 22px;
+    max-width: calc(100% - 44px);
+    padding: 16px 22px;
+    background: var(--paper);
+    border-radius: 12px;
+    font: 26px/1.2 "Cormorant Garamond", Georgia, serif;
+}
+
+.wp-danubia-home .photo-label em {
+    display: block;
+}
+
+.wp-danubia-home .about-copy>p:not(.eyebrow) {
+    color: var(--muted);
+    font-size: 15px;
+    max-width: 390px;
+    margin: 24px 0 14px;
+}
+
+.wp-danubia-home .about-copy .about-instagram-link {
+    min-height: 50px;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.wp-danubia-home .services {
+    display: grid;
+    grid-template-columns: minmax(0, 0.7fr) minmax(0, 1.3fr);
+    gap: 40px 6%;
+    max-width: calc(var(--content) - 40px);
+    width: calc(100% - 40px);
+    margin: 0 auto 88px;
+    padding: 64px clamp(24px, 5vw, 72px);
+    border-radius: 28px;
+    background: linear-gradient(145deg, #f5ece5, #f0e6de 62%, #ebddd2);
+}
+
+.wp-danubia-home .services-heading>p:not(.eyebrow) {
+    max-width: 280px;
+    margin: 24px 0 0;
+    font-size: 14px;
+    color: var(--muted);
+}
+
+.wp-danubia-home .services-list {
+    border-top: 1px solid #d6c3b4;
+}
+
+.wp-danubia-home .service-row {
+    display: grid;
+    grid-template-columns: 28px minmax(0, 1fr);
+    align-items: center;
+    gap: 14px;
+    padding: 26px 0;
+    border-bottom: 1px solid #d6c3b4;
+}
+
+.wp-danubia-home .service-index {
+    color: var(--muted);
+    font-size: 12px;
+    align-self: start;
+    padding-top: 8px;
+}
+
+.wp-danubia-home .service-row p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.85;
+    margin: 14px 0 0;
+}
+
+.wp-danubia-home .service-row p br {
+    display: none;
+}
+
+.wp-danubia-home .service-row h3 a {
+    text-decoration: underline;
+    text-decoration-color: #b59884;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 4px;
+}
+
+.wp-danubia-home .service-row h3 a:hover,
+.wp-danubia-home .service-row h3 a:focus-visible {
+    color: #715746;
+}
+
+.wp-danubia-home .services-bottom {
+    grid-column: 1/-1;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.wp-danubia-home .services-bottom>span {
+    font-size: 9px;
+    letter-spacing: 1.2px;
+    color: var(--muted);
+}
+
+.wp-danubia-home .services-bottom .button {
+    min-height: 58px;
+    padding-inline: clamp(20px, 3vw, 36px);
+    font-size: 15px;
+}
+
+.wp-danubia-home .invite {
+    text-align: center;
+}
+
+.wp-danubia-home .invite h2 {
+    font-size: clamp(48px, 5.8vw, 76px);
+}
+
+.wp-danubia-home .booking-intro {
+    color: var(--muted);
+    font-size: 14px;
+    margin: 24px 0;
+}
+
+.wp-danubia-home .booking-button {
+    min-height: 56px;
+    font-size: 13px;
+    padding: 16px 26px;
+}
+
+.wp-danubia-home .booking-caption {
+    margin: 12px 0 0;
+}
+
+.wp-danubia-home .contact-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 32px;
+    margin-top: 64px;
+    padding-top: 32px;
+    border-top: 1px solid var(--line);
+    text-align: left;
+}
+
+.wp-danubia-home .contact-grid>div {
+    min-width: 0;
+}
+
+.wp-danubia-home .contact-grid .eyebrow {
+    font-size: 9px;
+    margin-bottom: 12px;
+}
+
+.wp-danubia-home .contact-grid p {
+    color: var(--muted);
+    font-size: 13px;
+    margin: 0 0 8px;
+}
+
+.wp-danubia-home .contact-grid .text-link {
+    font-size: 12px;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 1024px) {
+    .wp-danubia-home .contact-grid {
+        gap: clamp(12px, 2vw, 20px);
+    }
+    .wp-danubia-home .contact-grid>div {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: clamp(14px, 2vw, 20px);
+        border: 1px solid var(--line);
+        border-radius: 16px;
+        background: #f4ebe4;
+    }
+    .wp-danubia-home .contact-grid>div>.text-link {
+        margin-top: auto;
+    }
+    .wp-danubia-home .contact-grid .eyebrow {
+        margin-bottom: 8px;
+    }
+}
+
+.wp-danubia-home footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px 40px;
+    flex-wrap: wrap;
+    margin-top: 48px;
+    padding: 48px var(--gutter) 80px;
+    background: #171514;
+    color: #e1cec0;
+    font-size: 11px;
+}
+
+.wp-danubia-home .footer-brand {
+    font-size: 10px;
+    letter-spacing: 1.5px;
+}
+
+.wp-danubia-home .mapin-credit {
+    color: #bbaa9e;
+    font-size: 10px;
+    padding: 8px 0;
+}
+
+.wp-danubia-home .mapin-credit span {
+    border-bottom: 1px solid #bbaa9e55;
+    padding-bottom: 2px;
+}
+
+.wp-danubia-home .mapin-credit:hover {
+    color: #fff4eb;
+}
+
+.wp-danubia-home footer>a,
+.wp-danubia-home footer .footer-credits a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+}
+
+.wp-danubia-home footer .footer-credits {
+    display: grid;
+    justify-items: center;
+}
+
+.wp-danubia-home footer .privacy-link {
+    min-height: 30px;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+@media (max-width: 1024px) {
+    .wp-danubia-home footer {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, max-content));
+        justify-content: center;
+        justify-items: center;
+        gap: 6px clamp(18px, 5vw, 46px);
+        padding-block: 32px max(82px, calc(66px + env(safe-area-inset-bottom)));
+        text-align: center;
+    }
+    .wp-danubia-home footer .footer-brand {
+        grid-column: 1 / -1;
+    }
+}
+
+.wp-danubia-home .floating-contact {
+    position: fixed;
+    right: max(16px, env(safe-area-inset-right));
+    bottom: max(16px, env(safe-area-inset-bottom));
+    display: grid;
+    place-items: center;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: var(--ink);
+    color: var(--paper);
+    border: 1px solid #ffffff60;
+    z-index: 30;
+}
+
+.wp-danubia-home .floating-contact svg {
+    width: 27px;
+    height: 27px;
+}
+
+.wp-danubia-home .skip {
+    position: fixed;
+    top: -100px;
+    left: 16px;
+    padding: 10px 16px;
+    background: white;
+    z-index: 40;
+}
+
+.wp-danubia-home .skip:focus {
+    top: 12px;
+}
+
+@media (max-width: 1100px) {
+    .wp-danubia-home header {
+        gap: 16px;
+        padding-block: 18px;
+    }
+    .wp-danubia-home .menu {
+        display: flex;
+    }
+    .wp-danubia-home header>.small {
+        margin-left: auto;
+    }
+    .wp-danubia-home header nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        padding: 16px var(--gutter) 22px;
+        background: var(--paper);
+        border-radius: 0 0 18px 18px;
+        box-shadow: 0 14px 20px #503c3210;
+    }
+    .wp-danubia-home header nav.open {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 2px;
+    }
+    .wp-danubia-home header nav a {
+        padding: 8px 0;
+        font-size: 14px;
+    }
+    .wp-danubia-home .brand-name strong {
+        font-size: 30px;
+    }
+    .wp-danubia-home .hero {
+        gap: 32px;
+    }
+    .wp-danubia-home .hero h1 {
+        font-size: clamp(42px, 5.4vw, 60px);
+    }
+    .wp-danubia-home .services {
+        grid-template-columns: 1fr;
+    }
+    .wp-danubia-home .services-heading>p:not(.eyebrow) {
+        max-width: 100%;
+    }
+    .wp-danubia-home .about-photo img {
+        height: 430px;
+    }
+    .wp-danubia-home .contact-grid {
+        gap: 24px;
+    }
+}
+
+@media (max-width: 767px) {
+    .wp-danubia-home {
+        --gutter: 24px;
+    }
+    .wp-danubia-home .section {
+        padding-block: 64px;
+    }
+    .wp-danubia-home .hero {
+        grid-template-columns: 1fr;
+        padding-block: 22px 42px;
+        gap: 20px;
+    }
+    .wp-danubia-home .hero-presentation {
+        grid-row: 1;
+    }
+    .wp-danubia-home .hero-copy {
+        padding: 0;
+    }
+    .wp-danubia-home .hero h1 {
+        font-size: clamp(42px, 9.5vw, 64px);
+        letter-spacing: -1.2px;
+    }
+    .wp-danubia-home h2 {
+        font-size: clamp(38px, 7vw, 52px);
+    }
+    .wp-danubia-home .hero-media {
+        width: min(100%, clamp(170px, calc((100svh - 315px) * 0.5625), 292px));
+    }
+    .wp-danubia-home .hero .intro {
+        margin-block: 16px 20px;
+    }
+    .wp-danubia-home .about {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+    .wp-danubia-home .about-copy {
+        order: 0;
+    }
+    .wp-danubia-home .about-photo {
+        order: 1;
+    }
+    .wp-danubia-home .about-photo img {
+        height: auto;
+        aspect-ratio: 5/4;
+        max-height: 520px;
+        border-radius: 24px 10px 24px 10px;
+    }
+    .wp-danubia-home .about-copy>p:not(.eyebrow) {
+        max-width: 520px;
+    }
+    .wp-danubia-home .services {
+        width: calc(100% - 32px);
+        padding: 40px 24px;
+        margin-bottom: 56px;
+        gap: 28px;
+        border-radius: 22px;
+    }
+    .wp-danubia-home .service-row {
+        grid-template-columns: 24px minmax(0, 1fr);
+        gap: 10px;
+    }
+    .wp-danubia-home .service-row h3 {
+        font-size: 32px;
+    }
+    .wp-danubia-home .services-bottom {
+        align-items: start;
+        flex-direction: column;
+    }
+    .wp-danubia-home .services-bottom .button {
+        width: 100%;
+    }
+    .wp-danubia-home .invite h2 {
+        font-size: clamp(46px, 9vw, 64px);
+    }
+    .wp-danubia-home .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+        margin-top: 48px;
+    }
+    .wp-danubia-home footer {
+        margin-top: 32px;
+        padding-top: 26px;
+    }
+}
+
+@media (max-width: 420px) {
+    .wp-danubia-home {
+        --gutter: 20px;
+    }
+    .wp-danubia-home header {
+        flex-wrap: wrap;
+        gap: 12px;
+        padding-block: 16px;
+    }
+    .wp-danubia-home .brand-name strong {
+        font-size: 28px;
+    }
+    .wp-danubia-home .brand-name>span {
+        font-size: 7px;
+    }
+    .wp-danubia-home header .menu {
+        margin-left: auto;
+    }
+    .wp-danubia-home header>.small {
+        order: 3;
+        flex: 0 0 100%;
+        margin: 0;
+    }
+    .wp-danubia-home .hero .eyebrow {
+        font-size: 9px;
+    }
+    .wp-danubia-home .services {
+        padding-inline: 20px;
+    }
+    .wp-danubia-home .service-row {
+        grid-template-columns: minmax(0, 1fr);
+    }
+    .wp-danubia-home .service-index {
+        grid-column: 1/-1;
+        padding-top: 0;
+    }
+    .wp-danubia-home .service-row h3 {
+        font-size: 30px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .wp-danubia-home {
+        scroll-behavior: auto;
+    }
+    .wp-danubia-home *,
+    .wp-danubia-home *::before,
+    .wp-danubia-home *::after {
+        transition: none !important;
+    }
+}
+
+
+/* Logo transparente com proporção uniforme nas duas páginas. */
+
+.wp-danubia-home header .brand {
+    display: block;
+    flex-shrink: 0;
+}
+
+.wp-danubia-home header .brand img {
+    display: block;
+    width: 210px;
+    height: auto;
+    max-width: 100%;
+    object-fit: contain;
+}
+
+@media (max-width: 800px) {
+    .wp-danubia-home header .brand img {
+        width: 180px;
+    }
+}
+
+@media (max-width: 540px) {
+    .wp-danubia-home header .brand img {
+        width: 155px;
+    }
+}
+
+
+/* Fotos e tour no conteúdo da página. */
+
+.wp-danubia-home .gallery-heading,
+.wp-danubia-home .tour-heading {
+    margin-bottom: 32px;
+}
+
+.wp-danubia-home .tour-frame {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16/9;
+    min-height: 320px;
+    border: 0;
+    border-radius: 28px;
+    margin-bottom: 24px;
+}
+
+.wp-danubia-home .hero-tour-link {
+    display: table;
+    margin-top: 22px;
+}
+
+.wp-danubia-home .photo-carousel {
+    --photos-per-page: 4;
+    margin-inline: auto;
+}
+
+.wp-danubia-home .photo-track {
+    display: block;
+    overflow: hidden;
+}
+
+.wp-danubia-home .photo-slide {
+    flex: 0 0 calc(100% / var(--photos-per-page));
+    min-width: 0;
+    padding-inline: 8px;
+}
+
+@media (max-width: 1023px) {
+    .wp-danubia-home .photo-carousel {
+        --photos-per-page: 2;
+        max-width: 650px;
+    }
+}
+
+@media (max-width: 599px) {
+    .wp-danubia-home .photo-carousel {
+        --photos-per-page: 1;
+        max-width: 300px;
+    }
+}
+
+.wp-danubia-home .photo-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+    margin-top: 20px;
+    font-size: 13px;
+}
+
+.wp-danubia-home .photo-controls button {
+    min-width: 44px;
+    min-height: 44px;
+    padding: 8px 14px;
+    border: 1px solid var(--line);
+    border-radius: 24px;
+    background: transparent;
+    color: inherit;
+    cursor: pointer;
+    font: inherit;
+}
+
+.wp-danubia-home .photo-controls button:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 4px;
+}
+
+.wp-danubia-home footer .mapin-credit {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    white-space: nowrap;
+    font-size: 11px;
+    letter-spacing: 0;
+    line-height: 1.6;
+}
+
+.wp-danubia-home footer .mapin-credit span {
+    display: inline-block;
+}
+
+.wp-danubia-home .photo-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 9/16;
+    object-fit: contain;
+    border-radius: 14px;
+    background: var(--panel);
+}
+
+
+/* Chamada de avaliação no centro da home. */
+
+.wp-danubia-home .review-section {
+    padding-top: 32px;
+    padding-bottom: 32px;
+}
+
+.wp-danubia-home .review-card {
+    max-width: 960px;
+    margin-inline: auto;
+    padding: clamp(30px, 4vw, 48px) clamp(24px, 4vw, 48px);
+    border: 1px solid var(--line);
+    border-radius: 24px;
+    background: var(--panel);
+    text-align: center;
+}
+
+.wp-danubia-home .review-card .eyebrow {
+    margin: 0 0 14px;
+    color: var(--accent);
+}
+
+.wp-danubia-home .review-card h2 {
+    margin: 0 0 18px;
+    font-size: clamp(30px, 3.5vw, 46px);
+    line-height: 1.12;
+}
+
+.wp-danubia-home .review-card .review-copy {
+    max-width: 490px;
+    margin: 0 auto 22px;
+    color: var(--muted);
+    text-wrap: pretty;
+}
+
+.wp-danubia-home .review-card .review-button {
+    max-width: 100%;
+    min-height: 60px;
+    padding-inline: clamp(24px, 4vw, 44px);
+    font-size: 16px;
+    background: var(--accent);
+    border-color: var(--accent);
+    white-space: normal;
+}
+
+.wp-danubia-home .review-card .review-button:hover {
+    background: var(--ink);
+    border-color: var(--ink);
+}
+
+.wp-danubia-home .review-card .review-caption {
+    margin: 12px 0 0;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+
+.wp-danubia-home main [id] {
+    scroll-margin-top: 120px;
+}
+
+@media (max-width: 1100px) {
+    .wp-danubia-home header.danubia-header nav.open {
+        flex-direction: column !important;
+        flex-wrap: nowrap !important;
+        align-items: stretch !important;
+        max-height: calc(100dvh - 140px - env(safe-area-inset-bottom, 0px));
+        overflow-y: auto;
+        overscroll-behavior: contain;
+    }
+    .wp-danubia-home header.danubia-header #main-navigation .nav-disclosure[open]>.submenu-panel {
+        position: static;
+        box-sizing: border-box;
+        width: 100%;
+        max-width: none;
+        max-height: none;
+        overflow: visible;
+        box-shadow: none;
+    }
+    .wp-danubia-home header.danubia-header #main-navigation .submenu-chevron {
+        display: none;
+    }
+}
+
+.wp-danubia-home main [id] {
+    scroll-margin-top: 120px;
+}
+
+
+/* BEGIN SHARED HEADER */
+
+
+/* CABEÇALHO COMPARTILHADO — fonte: styles/header.css. */
+
+
+/* CABEÇALHO PADRÃO: mesma navegação em todas as páginas. */
+
+.wp-danubia-home header.danubia-header {
+    box-sizing: border-box;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 32px;
+    gap: 24px;
+    z-index: 30;
+}
+
+.wp-danubia-home header.danubia-header .brand {
+    display: block;
+    flex: 0 1 210px;
+    min-width: 0;
+}
+
+.wp-danubia-home header.danubia-header .brand img {
+    display: block;
+    width: 210px;
+    max-width: 100%;
+    height: auto;
+}
+
+.wp-danubia-home header.danubia-header nav {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    width: auto;
+    order: 0;
+}
+
+.wp-danubia-home header.danubia-header nav a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    font: 400 12px/1.5 Arial, sans-serif;
+    text-decoration: none;
+    color: inherit;
+}
+
+.wp-danubia-home header.danubia-header>.button {
+    flex: 0 0 auto;
+    margin: 0;
+    order: 0;
+}
+
+.wp-danubia-home header.danubia-header .menu {
+    display: none;
+    position: relative;
+    flex: 0 0 44px;
+    width: 44px;
+    height: 44px;
+    min-height: 44px;
+    padding: 0;
+    margin: 0 0 0 auto;
+    border: 1px solid #cdb9a9;
+    border-radius: 50%;
+    background: transparent;
+    box-shadow: none;
+    color: #493b31;
+    font-size: 0 !important;
+    line-height: 0;
+    cursor: pointer;
+}
+
+.wp-danubia-home header.danubia-header .menu::before,
+.wp-danubia-home header.danubia-header .menu::after {
+    content: "";
+    position: absolute;
+    left: 12px;
+    top: 21px;
+    width: 18px;
+    height: 1px;
+    background: currentColor;
+    transform: translateY(-3px);
+    transition: transform .2s ease;
+}
+
+.wp-danubia-home header.danubia-header .menu::after {
+    transform: translateY(3px);
+}
+
+.wp-danubia-home header.danubia-header .menu[aria-expanded="true"]::before {
+    transform: rotate(45deg);
+}
+
+.wp-danubia-home header.danubia-header .menu[aria-expanded="true"]::after {
+    transform: rotate(-45deg);
+}
+
+.wp-danubia-home header.danubia-header .menu:hover {
+    background: #eee3da;
+}
+
+.wp-danubia-home header.danubia-header .menu:focus-visible {
+    outline: 2px solid #826653;
+    outline-offset: 4px;
+}
+
+@media (max-width: 1100px) {
+    .wp-danubia-home header.danubia-header {
+        gap: 16px;
+        padding: 16px 28px;
+    }
+    .wp-danubia-home header.danubia-header .menu {
+        display: block;
+    }
+    .wp-danubia-home header.danubia-header nav,
+    .wp-danubia-home header.danubia-header nav:not(.open) {
+        display: none;
+    }
+    .wp-danubia-home header.danubia-header nav.open {
+        box-sizing: border-box;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        width: 100%;
+        max-width: none;
+        margin: 0;
+        padding: 12px 28px 20px;
+        gap: 0;
+        background: #faf6f2;
+        border-top: 1px solid #e1d4ca;
+        border-radius: 0 0 20px 20px;
+        box-shadow: 0 12px 20px #493b3110;
+    }
+    .wp-danubia-home header.danubia-header nav a {
+        padding: 10px 0;
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 600px) {
+    .wp-danubia-home header.danubia-header {
+        padding: 16px 20px;
+    }
+    .wp-danubia-home header.danubia-header>.button {
+        display: none !important;
+    }
+    .wp-danubia-home header.danubia-header .brand {
+        flex-basis: 170px;
+    }
+    .wp-danubia-home header.danubia-header .brand img {
+        width: 170px;
+    }
+    .wp-danubia-home header.danubia-header nav.open {
+        padding-inline: 20px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .wp-danubia-home header.danubia-header .menu::before,
+    .wp-danubia-home header.danubia-header .menu::after {
+        transition: none;
+    }
+}
+
+
+/* Mega hair fica dentro do submenu de Serviços. */
+
+.wp-danubia-home nav .nav-services {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 2px;
+}
+
+.wp-danubia-home nav .nav-disclosure {
+    position: static;
+    border: 0;
+    margin: 0;
+    padding: 0;
+}
+
+.wp-danubia-home nav .nav-disclosure>summary {
+    display: grid;
+    place-items: center;
+    width: 36px;
+    min-height: 44px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    cursor: pointer;
+    color: #826653;
+    border-radius: 12px;
+}
+
+.wp-danubia-home nav .nav-disclosure>summary::-webkit-details-marker {
+    display: none;
+}
+
+.wp-danubia-home nav .nav-disclosure>summary::after {
+    content: none;
+}
+
+.wp-danubia-home nav .nav-disclosure>summary:hover {
+    background: #eee3da;
+}
+
+.wp-danubia-home nav .nav-disclosure>summary:focus-visible {
+    outline: 2px solid #826653;
+    outline-offset: 2px;
+}
+
+.wp-danubia-home nav .nav-disclosure[open]>summary .submenu-chevron {
+    transform: rotate(180deg);
+}
+
+.wp-danubia-home nav .nav-disclosure .submenu-panel {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    z-index: 50;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    min-width: 195px;
+    padding: 10px 16px;
+    gap: 0;
+    background: #faf6f2;
+    border: 1px solid #e1d4ca;
+    border-radius: 14px;
+    box-shadow: 0 12px 28px #493b3114;
+}
+
+.wp-danubia-home nav .nav-disclosure:not([open]) .submenu-panel {
+    display: none;
+}
+
+.wp-danubia-home nav .nav-disclosure .submenu-panel a {
+    width: 100%;
+    min-height: 44px;
+    padding: 10px 0;
+    white-space: nowrap;
+}
+
+.wp-danubia-home nav .nav-disclosure .submenu-panel a:hover {
+    color: #826653;
+}
+
+@media (max-width: 1100px) {
+    .wp-danubia-home nav .nav-services {
+        flex-wrap: wrap;
+        width: 100%;
+    }
+    .wp-danubia-home nav .nav-disclosure[open] {
+        display: block;
+    }
+    .wp-danubia-home nav .nav-disclosure .submenu-panel {
+        position: static;
+        flex-basis: 100%;
+        width: 100%;
+        min-width: 0;
+        margin-bottom: 10px;
+        padding: 4px 16px;
+        box-shadow: none;
+        border-radius: 12px;
+    }
+}
+
+
+/* SERVIÇOS: texto e seta formam um único controle para abrir as opções. */
+
+.wp-danubia-home header.danubia-header nav .nav-services>.nav-disclosure>summary {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 9px;
+    width: auto;
+    min-width: 0;
+    min-height: 44px;
+    margin: 0;
+    padding: 8px 0;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    color: inherit;
+    font: 400 12px/1.5 Arial, sans-serif;
+    list-style: none;
+    cursor: pointer;
+}
+
+.wp-danubia-home header.danubia-header nav .nav-services>.nav-disclosure>summary::-webkit-details-marker {
+    display: none;
+}
+
+.wp-danubia-home header.danubia-header nav .nav-services>.nav-disclosure>summary::after {
+    content: none;
+}
+
+.wp-danubia-home header.danubia-header nav .nav-services>.nav-disclosure>summary .services-label {
+    transform: none;
+}
+
+.wp-danubia-home header.danubia-header nav .nav-services>.nav-disclosure>summary .submenu-chevron {
+    color: #826653;
+    transition: transform .2s ease;
+}
+
+.wp-danubia-home header.danubia-header nav .nav-services>.nav-disclosure[open]>summary {
+    color: #826653;
+}
+
+.wp-danubia-home header.danubia-header nav .nav-services>.nav-disclosure[open]>summary .submenu-chevron {
+    transform: rotate(180deg);
+}
+
+.wp-danubia-home header.danubia-header nav .nav-services>.nav-disclosure>summary:hover {
+    color: #826653;
+    background: transparent;
+}
+
+.wp-danubia-home header.danubia-header nav .nav-services>.nav-disclosure>summary:focus-visible {
+    outline: 2px solid #826653;
+    outline-offset: 4px;
+    border-radius: 4px;
+}
+
+@media (max-width: 1100px) {
+    .wp-danubia-home header.danubia-header nav .nav-services>.nav-disclosure {
+        width: 100%;
+    }
+    .wp-danubia-home header.danubia-header nav .nav-services>.nav-disclosure>summary {
+        width: 100%;
+        min-height: 48px;
+        justify-content: space-between;
+        font-size: 14px;
+    }
+    .wp-danubia-home header.danubia-header nav .nav-services .submenu-panel {
+        margin-top: 2px;
+        padding: 6px 16px;
+        background: #f5eee8;
+    }
+}
+
+@container mega-page (max-width: 1100px) {
+    .wp-danubia-home header.danubia-header nav .nav-services>.nav-disclosure {
+        width: 100%;
+    }
+    .wp-danubia-home header.danubia-header nav .nav-services>.nav-disclosure>summary {
+        width: 100%;
+        min-height: 48px;
+        justify-content: space-between;
+        font-size: 14px;
+    }
+    .wp-danubia-home header.danubia-header nav .nav-services .submenu-panel {
+        margin-top: 2px;
+        padding: 6px 16px;
+        background: #f5eee8;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .wp-danubia-home header.danubia-header nav .nav-services>.nav-disclosure>summary .submenu-chevron {
+        transition: none;
+    }
+}
+
+
+/* Submenu sempre vertical, inclusive em temas WordPress que usam flex nas listas. */
+
+.wp-danubia-home header.danubia-header #main-navigation .nav-disclosure[open] {
+    display: block !important;
+}
+
+.wp-danubia-home header.danubia-header #main-navigation .nav-disclosure[open]>.submenu-panel {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-auto-flow: row;
+    align-items: stretch;
+    gap: 0;
+}
+
+.wp-danubia-home header.danubia-header #main-navigation .submenu-panel>a {
+    display: flex !important;
+    align-items: center;
+    width: 100%;
+    min-width: 0;
+    min-height: 44px;
+    margin: 0;
+    float: none;
+    white-space: normal;
+}
+
+
+/* Mantém os links do submenu acionáveis, inclusive quando a página está ativa. */
+
+.wp-danubia-home header.danubia-header #main-navigation .submenu-panel>a[href] {
+    position: relative;
+    z-index: 1;
+    pointer-events: auto !important;
+    cursor: pointer !important;
+}
+
+.wp-danubia-home header.danubia-header #main-navigation .submenu-panel>a[href]:hover,
+.wp-danubia-home header.danubia-header #main-navigation .submenu-panel>a[href]:focus-visible {
+    color: #826653;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+
+/* Todos os serviços: toda a linha é um link, incluindo texto e seta. */
+
+.wp-danubia-home header.danubia-header #main-navigation .submenu-panel>a.submenu-link {
+    display: flex !important;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    width: 100%;
+    min-height: 48px;
+    padding: 12px 8px;
+    border-radius: 8px;
+    pointer-events: auto !important;
+    cursor: pointer !important;
+    text-decoration: none;
+}
+
+.wp-danubia-home header.danubia-header #main-navigation .submenu-panel>a.submenu-link>span {
+    pointer-events: none;
+}
+
+.wp-danubia-home header.danubia-header #main-navigation .submenu-panel>a.submenu-link>span:last-child {
+    flex-shrink: 0;
+    color: #826653;
+}
+
+.wp-danubia-home header.danubia-header #main-navigation .submenu-panel>a.submenu-link:hover,
+.wp-danubia-home header.danubia-header #main-navigation .submenu-panel>a.submenu-link:focus-visible {
+    background: #eee3da;
+    color: #493b31;
+}
+
+
+/* Lista completa de serviços, preservando a paleta do cabeçalho. */
+
+.wp-danubia-home header.danubia-header #main-navigation .nav-disclosure[open]>.submenu-panel {
+    display: flex !important;
+    flex-direction: column !important;
+    width: 280px;
+    max-width: calc(100vw - 40px);
+    max-height: min(70vh, 620px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+}
+
+.wp-danubia-home header.danubia-header #main-navigation .submenu-panel>a.submenu-featured {
+    color: #826653;
+    background: #eee3da;
+    font-weight: 600;
+    border-radius: 8px;
+}
+
+.wp-danubia-home header.danubia-header #main-navigation .submenu-panel>a {
+    box-sizing: border-box;
+    flex-shrink: 0;
+}
+
+.wp-danubia-home main [id] {
+    scroll-margin-top: 120px;
+}
+
+@media (max-width: 1100px) {
+    .wp-danubia-home header.danubia-header nav.open {
+        flex-direction: column !important;
+        flex-wrap: nowrap !important;
+        align-items: stretch !important;
+        max-height: calc(100dvh - 140px - env(safe-area-inset-bottom, 0px));
+        overflow-y: auto;
+        overscroll-behavior: contain;
+    }
+    .wp-danubia-home header.danubia-header #main-navigation .nav-disclosure[open]>.submenu-panel {
+        position: static;
+        box-sizing: border-box;
+        width: 100%;
+        max-width: none;
+        max-height: none;
+        overflow: visible;
+        box-shadow: none;
+    }
+    .wp-danubia-home header.danubia-header #main-navigation .submenu-chevron {
+        display: none;
+    }
+}
+
+
+/* HEADER HOME UNIFICADO: aplicar por último em todas as páginas. */
+
+.wp-danubia-home header.danubia-header {
+    background: #f8f1eb;
+    color: #191715;
+    font: 400 14px/1.8 "Manrope", Arial, sans-serif;
+    box-shadow: 0 8px 20px -16px #442d1f3d;
+    border: 0;
+    border-radius: 0;
+}
+
+.wp-danubia-home header.danubia-header,
+.wp-danubia-home header.danubia-header * {
+    box-sizing: border-box;
+}
+
+.wp-danubia-home header.danubia-header .brand {
+    padding: 0;
+    margin: 0;
+    border: 0;
+}
+
+.wp-danubia-home header.danubia-header .brand img {
+    height: auto;
+    max-height: none;
+    object-fit: contain;
+}
+
+.wp-danubia-home header.danubia-header nav {
+    margin: 0;
+    padding: 0;
+    color: #191715;
+}
+
+.wp-danubia-home header.danubia-header nav a {
+    letter-spacing: normal;
+    text-transform: none;
+    text-decoration: none;
+    opacity: 1;
+}
+
+.wp-danubia-home header.danubia-header nav a[aria-current] {
+    pointer-events: auto;
+}
+
+.wp-danubia-home header.danubia-header>a.button.small {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 12px 18px;
+    gap: 16px;
+    border: 1px solid #191715;
+    border-radius: 12px;
+    background: #191715;
+    color: #f8f1eb;
+    font: 400 12px/1.5 "Manrope", Arial, sans-serif;
+    letter-spacing: normal;
+    text-transform: none;
+    text-decoration: none;
+    white-space: nowrap;
+    box-shadow: none;
+}
+
+.wp-danubia-home header.danubia-header>a.button.small:hover {
+    background: #39302a;
+}
+
+.wp-danubia-home header.danubia-header>a.button.small span {
+    font-size: 21px;
+    line-height: 1;
+}
+
+.wp-danubia-home header.danubia-header #main-navigation .services-label {
+    font: inherit;
+}
+
+.wp-danubia-home header.danubia-header #main-navigation .submenu-panel a {
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.wp-danubia-home header.danubia-header #main-navigation .nav-disclosure:not([open])>.submenu-panel {
+    display: none !important;
+}
+
+@media (max-width: 1100px) {
+    .wp-danubia-home header.danubia-header #main-navigation .submenu-panel a {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 600px) {
+    .wp-danubia-home header.danubia-header>a.button.small {
+        display: none !important;
+    }
+}
+
+
+/* Base tipográfica da navegação igual à Home. */
+
+.wp-danubia-home header.danubia-header #main-navigation .submenu-chevron {
+    font-size: 9px;
+    line-height: 1.8;
+}
+
+.wp-danubia-home header.danubia-header nav {
+    font: 400 12px/1.8 "Manrope", Arial, sans-serif;
+    background: transparent;
+    border-radius: 0;
+}
+
+@media (max-width: 1100px) {
+    .wp-danubia-home header.danubia-header nav:not(.open) {
+        background: #f8f1eb;
+        border-radius: 0 0 18px 18px;
+    }
+}
+
+
+/* Serviços navega ao clicar no texto e mantém o submenu por hover. */
+
+.wp-danubia-home header.danubia-header #main-navigation summary>a.services-label {
+    display: inline-flex;
+    min-height: 0;
+    padding: 0;
+    color: inherit;
+    font: inherit;
+    pointer-events: auto !important;
+    cursor: pointer;
+}
+
+
+/* END SHARED HEADER */
+
+
+/* Detalhes de leitura, navegação e acabamento */
+
+.wp-danubia-home header.danubia-header nav a[aria-current="page"] {
+    text-decoration: underline;
+    text-decoration-color: #a77259;
+    text-underline-offset: .38em;
+    text-decoration-thickness: 1.5px;
+}
+
+.wp-danubia-home :is(a,
+button,
+summary,
+video):focus-visible {
+    outline: 3px solid #864d37;
+    outline-offset: 3px;
+    box-shadow: 0 0 0 3px #fffaf4;
+}
+
+.wp-danubia-home main :is(h1,
+h2) {
+    text-wrap: balance;
+}
+
+.wp-danubia-home main p {
+    text-wrap: pretty;
+}
+
+.wp-danubia-home main .button:hover {
+    background-color: #704333;
+    color: #fffaf5;
+}
+
+.wp-danubia-home main [id] {
+    scroll-margin-top: 1.5rem;
+}
+
+.wp-danubia-home .review-section .review-card {
+    background: linear-gradient(115deg, #f5e9df, #efdbd0);
+    border-color: #d9bcab;
+}
+
+.wp-danubia-home .about-copy em {
+    color: #804f3a;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .wp-danubia-home {
+        scroll-behavior: auto;
+    }
+    .wp-danubia-home * {
+        transition-duration: 0s !important;
+        animation-duration: 0s !important;
+    }
+}
+
+.wp-danubia-home .hero-presentation .hero-sound:not([hidden]) {
+    display: block;
+    margin: 12px auto 0;
+    min-height: 44px;
+    padding: 10px 22px;
+    border: 0;
+    border-radius: 24px;
+    background: #704333;
+    color: #fffaf5;
+    font: 600 14px Manrope, sans-serif;
+    cursor: pointer;
+}
+
+.wp-danubia-home .hero-sound[hidden] {
+    display: none !important;
+}
+
+
+/* ================================================================
+   HOME — refinamento de layout e rodapé | Espaço Danúbia Santos
+   Mantém o HTML, JS, identidade e regras de mídia originais.
+   ================================================================ */
+
+
+/* Libera apenas os ancestrais da Home personalizada, sem atingir
+   containers de outras páginas ou os elementos internos do conteúdo. */
+
+body:has(.wp-danubia-home) :is( #page,
+#content,
+.site-content,
+.ast-container,
+#primary,
+.site-main,
+.ast-article-single,
+.entry-content,
+.elementor,
+.elementor-section,
+.elementor-container,
+.elementor-column,
+.elementor-widget-wrap,
+.e-con,
+.e-con-inner,
+.elementor-widget-html,
+.elementor-widget-container,
+.wp-block-html,
+.wp-block-group,
+.wp-block-post-content):has(.wp-danubia-home) {
+    box-sizing: border-box;
+    width: 100% !important;
+    max-width: none !important;
+    min-width: 0 !important;
+    height: auto !important;
+    max-height: none !important;
+    margin-inline: 0 !important;
+    padding-inline: 0 !important;
+    overflow: visible !important;
+    --content-width: 100%;
+    --container-max-width: 100%;
+    --width: 100%;
+    --padding-left: 0px;
+    --padding-right: 0px;
+}
+
+body:has(.wp-danubia-home) :is( .ast-article-single,
+.entry-content,
+.elementor-section,
+.elementor-container,
+.elementor-column,
+.elementor-widget-wrap,
+.e-con,
+.e-con-inner,
+.elementor-widget-html,
+.elementor-widget-container,
+.wp-block-html):has(.wp-danubia-home) {
+    margin-block: 0 !important;
+    padding-block: 0 !important;
+    --padding-top: 0px;
+    --padding-bottom: 0px;
+}
+
+.wp-danubia-home {
+    box-sizing: border-box;
+    display: block;
+    width: 100% !important;
+    max-width: none !important;
+    min-width: 0;
+    height: auto !important;
+    max-height: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: visible !important;
+    --home-edge: max(var(--gutter), calc((100% - var(--content)) / 2 + var(--gutter)));
+}
+
+.wp-danubia-home>main {
+    display: block;
+    width: 100% !important;
+    max-width: none !important;
+    min-height: 0 !important;
+    height: auto !important;
+    max-height: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: visible !important;
+}
+
+
+/* Ajustes suaves de ritmo, mantendo o desenho original. */
+
+@media (min-width: 768px) {
+    .wp-danubia-home .section:not(.hero):not(.services):not(.invite):not(.review-section) {
+        padding-block: clamp(56px, 5vw, 76px);
+    }
+    .wp-danubia-home .services {
+        margin-bottom: clamp(28px, 3vw, 42px);
+    }
+    .wp-danubia-home .service-row {
+        padding-block: 23px;
+    }
+    .wp-danubia-home .gallery-heading,
+    .wp-danubia-home .tour-heading {
+        margin-bottom: 26px;
+    }
+}
+
+.wp-danubia-home .button {
+    max-width: 100%;
+    text-align: center;
+}
+
+.wp-danubia-home .tour-frame {
+    max-width: 100%;
+}
+
+
+/* A última seção conserva seu conteúdo e conecta o fundo ao rodapé. */
+
+.wp-danubia-home .section.invite,
+.wp-danubia-home>main>.invite {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: none;
+    margin: 0 !important;
+    padding: clamp(44px, 5vw, 72px) var(--home-edge) 24px;
+    border-radius: 28px 28px 0 0;
+    background: linear-gradient(180deg, var(--paper), var(--panel));
+}
+
+.wp-danubia-home .invite .contact-grid {
+    margin-top: clamp(28px, 4vw, 44px);
+    padding-top: 26px;
+    padding-bottom: 0;
+    margin-bottom: 0;
+    align-items: start;
+}
+
+.wp-danubia-home .contact-grid>div {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+
+/* Rodapé: todos os links, largura integral e sem altura fixa. */
+
+.wp-danubia-home footer {
+    box-sizing: border-box !important;
+    position: relative !important;
+    inset: auto !important;
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1fr) !important;
+    align-items: center;
+    justify-items: stretch;
+    gap: 12px 24px !important;
+    width: 100% !important;
+    max-width: none !important;
+    min-width: 0;
+    height: auto !important;
+    max-height: none !important;
+    min-height: 0 !important;
+    overflow: visible !important;
+    clear: both;
+    float: none;
+    margin: 0 !important;
+    padding: 24px max(var(--home-edge), 80px) !important;
+    background: #171514 !important;
+    color: #e1cec0 !important;
+    border: 0;
+    border-radius: 0 !important;
+    font: 400 11px/1.65 Manrope, Arial, sans-serif;
+}
+
+.wp-danubia-home footer>* {
+    grid-column: auto !important;
+    min-width: 0;
+    max-width: 100%;
+    height: auto;
+    margin: 0 !important;
+    overflow: visible;
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+
+.wp-danubia-home footer>.footer-brand {
+    display: block !important;
+    justify-self: start;
+    text-align: left;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    color: inherit;
+}
+
+.wp-danubia-home footer>.footer-credits {
+    display: grid !important;
+    justify-items: center;
+    gap: 0;
+    text-align: center;
+}
+
+.wp-danubia-home footer>a:last-child {
+    justify-self: end;
+    text-align: right;
+}
+
+.wp-danubia-home footer a,
+.wp-danubia-home footer .mapin-credit {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    height: auto !important;
+    min-width: 0;
+    max-width: 100%;
+    margin: 0 !important;
+    padding: 3px 0;
+    color: inherit !important;
+    white-space: normal !important;
+    overflow-wrap: anywhere;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+.wp-danubia-home footer .privacy-link {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    text-decoration-color: #bbaa9e;
+}
+
+.wp-danubia-home footer a:hover {
+    color: #fff4eb !important;
+}
+
+.wp-danubia-home footer a:focus-visible {
+    outline: 2px solid #e1cec0;
+    outline-offset: 3px;
+    box-shadow: none;
+}
+
+@media (max-width: 767px) {
+    .wp-danubia-home .section.invite,
+    .wp-danubia-home>main>.invite {
+        padding: 40px var(--gutter) 24px;
+        border-radius: 22px 22px 0 0;
+    }
+    .wp-danubia-home .invite .contact-grid {
+        margin-top: 30px;
+        padding-top: 22px;
+    }
+    .wp-danubia-home footer {
+        grid-template-columns: minmax(0, 1fr) !important;
+        justify-items: center;
+        text-align: center;
+        gap: 8px !important;
+        /* Reserva espaço para o botão flutuante de WhatsApp. */
+        padding: 24px var(--gutter) max(76px, calc(66px + env(safe-area-inset-bottom, 0px))) !important;
+    }
+    .wp-danubia-home footer>.footer-brand,
+    .wp-danubia-home footer>a:last-child {
+        justify-self: center;
+        text-align: center;
+    }
+}
+
+
+/* HOME — botões internos e controle de áudio. Mantém o refinamento anterior. */
+
+.wp-danubia-home .services-heading .services-page-button,
+.wp-danubia-home .service-mega .mega-page-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    max-width: 100%;
+    min-height: 48px;
+    padding: 12px 20px;
+    border-radius: 12px;
+    font: 500 12px/1.5 Manrope, Arial, sans-serif;
+    white-space: normal;
+    text-align: center;
+    text-decoration: none;
+}
+
+.wp-danubia-home .services-heading .services-page-button {
+    margin-top: 24px;
+}
+
+.wp-danubia-home .service-mega .mega-page-button {
+    margin-top: 16px;
+    background: transparent;
+    border: 1px solid var(--accent);
+    color: #715746;
+}
+
+.wp-danubia-home main .service-mega .mega-page-button:hover,
+.wp-danubia-home main .service-mega .mega-page-button:focus-visible {
+    background: var(--accent);
+    color: var(--paper);
+}
+
+.wp-danubia-home .services-page-button span,
+.wp-danubia-home .mega-page-button span {
+    font-size: 16px;
+    flex: 0 0 auto;
+}
+
+.wp-danubia-home .hero-media {
+    height: auto;
+}
+
+.wp-danubia-home .hero-presentation .hero-sound:not([hidden]) {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 7px;
+    min-height: 44px;
+    margin: 8px auto 0;
+    padding: 6px 14px;
+    border: 1px solid #d9bbab80;
+    border-radius: 24px;
+    background: transparent;
+    color: #f1dccb;
+    font: 500 12px/1.5 Manrope, Arial, sans-serif;
+    box-shadow: none;
+}
+
+.wp-danubia-home .hero-presentation .hero-sound:not([hidden]):hover {
+    background: #f1dccb14;
+    color: #fffaf5;
+}
+
+.wp-danubia-home .hero-sound svg {
+    flex: 0 0 16px;
+}
+
+.wp-danubia-home .photo-track {
+    scroll-behavior: auto;
+}
+
+.wp-danubia-home .photo-controls {
+    flex-wrap: wrap;
+}
+
+@media (max-width: 420px) {
+    .wp-danubia-home .services-heading .services-page-button,
+    .wp-danubia-home .service-mega .mega-page-button {
+        width: 100%;
+    }
+}
+
+/* Contraste sobre o fundo marrom da abertura. */
+.wp-danubia-home #inicio .hero-copy :is(h1, .intro, .eyebrow, .hero-tour-link) {
+    color: #fffaf5 !important;
+    opacity: 1;
+}
+.wp-danubia-home #inicio .hero-copy h1 em {
+    color: #ffdfc3 !important;
+}
+
+.wp-danubia-home .danubia-photo-strip {
+    display: flex;
+    width: 100%;
+}
+.wp-danubia-home .photo-carousel:not([data-danubia-gallery-ready]) .photo-track {
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+}
+.wp-danubia-home .photo-slide {
+    scroll-snap-align: start;
+}
+.wp-danubia-home .photo-carousel[data-danubia-gallery-ready] .photo-controls {
+    display: flex !important;
+    position: relative;
+    z-index: 2;
+}
+.wp-danubia-home .photo-controls :is(.photo-prev, .photo-next) {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: #46352e;
+    background: #fffaf5;
+    border-color: #826653;
+    font-size: 22px;
+}
+@media (max-width: 480px) {
+    .wp-danubia-home #inicio .hero-copy h1 {
+        font-size: clamp(32px, 10vw, 46px);
+    }
+}
+
+/* Menu da Home em celulares e tablets, inclusive com o tema Astra. */
+@media (max-width: 1100px) {
+    .wp-danubia-home header.danubia-header > button.menu[aria-controls] {
+        display: block !important;
+        visibility: visible !important;
+        opacity: 1 !important;
+        pointer-events: auto !important;
+        position: relative;
+        z-index: 5;
+        flex: 0 0 44px;
+        width: 44px;
+        height: 44px;
+        padding: 0 !important;
+        background: #49362d !important;
+        color: #fffaf5 !important;
+        border: 0 !important;
+    }
+    .wp-danubia-home header.danubia-header > button.menu[aria-controls]::before,
+    .wp-danubia-home header.danubia-header > button.menu[aria-controls]::after {
+        content: "" !important;
+        display: block !important;
+        left: 12px;
+        top: 21px;
+        height: 2px;
+        width: 20px;
+        background: currentColor !important;
+    }
+    .wp-danubia-home header.danubia-header > button.menu[aria-expanded="false"]::before {
+        transform: translateY(-6px);
+        box-shadow: 0 6px currentColor;
+    }
+    .wp-danubia-home header.danubia-header > button.menu[aria-expanded="false"]::after {
+        transform: translateY(6px);
+    }
+}

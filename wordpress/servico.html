@@ -1,0 +1,2993 @@
+<style>
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap");
+.wp-danubia-servicos {
+    --paper: #faf6f2;
+    --ink: #211c19;
+    --muted: #786b62;
+    --line: #e1d4ca;
+    --nude: #eee3da;
+}
+
+.wp-danubia-servicos * {
+    box-sizing: border-box;
+}
+
+.wp-danubia-servicos {
+    scroll-behavior: smooth;
+}
+
+.wp-danubia-servicos {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font: 14px/1.8 Manrope, Arial, sans-serif;
+}
+
+.wp-danubia-servicos a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.wp-danubia-servicos a:focus-visible,
+.wp-danubia-servicos button:focus-visible {
+    outline: 2px solid #826653;
+    outline-offset: 5px;
+}
+
+.wp-danubia-servicos header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px 32px;
+}
+
+.wp-danubia-servicos .brand {
+    display: block;
+    flex-shrink: 0;
+}
+
+.wp-danubia-servicos .brand img {
+    display: block;
+    width: 210px;
+    height: auto;
+    max-width: 100%;
+}
+
+.wp-danubia-servicos nav {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.wp-danubia-servicos nav a {
+    padding: 10px 0;
+    font-size: 12px;
+}
+
+.wp-danubia-servicos nav a:hover,
+.wp-danubia-servicos nav a[aria-current] {
+    color: #826653;
+}
+
+.wp-danubia-servicos nav a[aria-current] {
+    border-bottom: 1px solid #bda28f;
+}
+
+.wp-danubia-servicos .button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    min-height: 48px;
+    padding: 13px 24px;
+    border: 1px solid var(--ink);
+    border-radius: 28px;
+    background: var(--ink);
+    color: var(--paper);
+    font-size: 12px;
+}
+
+.wp-danubia-servicos .button:hover {
+    background: #493b31;
+}
+
+.wp-danubia-servicos .menu {
+    display: none;
+}
+
+.wp-danubia-servicos .wrap {
+    max-width: 1120px;
+    margin: auto;
+    padding: 64px 32px;
+}
+
+.wp-danubia-servicos h1,
+.wp-danubia-servicos h2,
+.wp-danubia-servicos h3 {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-weight: 400;
+    line-height: 1.1;
+    margin: 0;
+}
+
+.wp-danubia-servicos h1 {
+    font-size: clamp(56px, 6.5vw, 80px);
+    letter-spacing: -1.8px;
+}
+
+.wp-danubia-servicos h2 {
+    font-size: clamp(32px, 3.8vw, 44px);
+    letter-spacing: -0.8px;
+}
+
+.wp-danubia-servicos h3 {
+    font-size: clamp(32px, 3.6vw, 44px);
+    letter-spacing: -0.6px;
+}
+
+.wp-danubia-servicos em {
+    color: #826653;
+    font-weight: 400;
+}
+
+.wp-danubia-servicos .eyebrow {
+    font-size: 10px;
+    letter-spacing: 1.8px;
+    font-weight: 500;
+    margin: 0 0 20px;
+}
+
+.wp-danubia-servicos .hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 56px;
+    align-items: center;
+    padding-top: 32px;
+    padding-bottom: 56px;
+}
+
+.wp-danubia-servicos .intro {
+    color: var(--muted);
+    margin: 20px 0 0;
+}
+
+.wp-danubia-servicos .hero.services-hero {
+    position: relative;
+    isolation: isolate;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-items: end;
+    min-height: 34rem;
+    min-height: clamp(34rem, 78svh, 52rem);
+    padding: 0;
+    overflow: hidden;
+    background: #332620;
+    color: var(--paper);
+}
+
+.wp-danubia-servicos .hero.services-hero::after {
+    position: absolute;
+    z-index: 1;
+    inset: auto -2% -1px;
+    height: clamp(12px, 2.2vw, 30px);
+    border-radius: 50% 50% 0 0 / 100% 100% 0 0;
+    background: var(--paper);
+    box-shadow: 0 -1px 0 rgb(225 212 202 / 75%);
+    pointer-events: none;
+    content: "";
+}
+
+.wp-danubia-servicos .services-hero-copy.wrap {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    padding-block: 72px clamp(56px, 10svh, 100px);
+}
+
+.wp-danubia-servicos .hero.services-hero .eyebrow,
+.wp-danubia-servicos .hero.services-hero .intro {
+    color: inherit;
+}
+
+.wp-danubia-servicos .services-hero h1 {
+    font-size: clamp(56px, 8vw, 108px);
+    line-height: 0.94;
+    text-shadow: 0 3px 22px rgb(26 17 13 / 62%);
+}
+
+.wp-danubia-servicos .services-hero h1 em {
+    color: #f1dccb;
+}
+
+.wp-danubia-servicos .hero.services-hero .intro {
+    margin-top: 24px;
+}
+
+.wp-danubia-servicos .hero.services-hero .eyebrow,
+.wp-danubia-servicos .hero.services-hero .intro {
+    text-shadow: 0 2px 8px rgb(26 17 13 / 72%);
+}
+
+.wp-danubia-servicos .services-hero .hero-booking {
+    margin-top: 0;
+    background: var(--paper);
+    border-color: var(--paper);
+    color: var(--ink);
+}
+
+.wp-danubia-servicos .services-hero-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px 22px;
+    margin-top: 24px;
+}
+
+.wp-danubia-servicos .services-catalog-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 44px;
+    color: inherit;
+    font-size: 13px;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    text-shadow: 0 2px 8px rgb(26 17 13 / 72%);
+}
+
+.wp-danubia-servicos .services-hero .hero-booking:hover {
+    background: var(--nude);
+    border-color: var(--nude);
+}
+
+.wp-danubia-servicos .services-portrait {
+    position: absolute;
+    inset: 0 0 0 auto;
+    width: min(62%, 660px);
+    width: min(62%, 660px, 76svh);
+    margin: 0;
+    overflow: hidden;
+}
+
+.wp-danubia-servicos .services-portrait::before {
+    position: absolute;
+    inset: -24px;
+    background: #332620 url("https://espacodanubiasantos.com.br/wp-content/uploads/PASTA-DAS-MIDIAS/danubia_arrumandocabelo-capa.jpg") center 25% / cover no-repeat;
+    filter: blur(24px) brightness(0.52) saturate(0.72);
+    content: "";
+}
+
+.wp-danubia-servicos .services-portrait video {
+    position: relative;
+    display: block;
+    width: auto;
+    max-width: 100%;
+    height: 100%;
+    aspect-ratio: 9/16;
+    margin-inline: auto;
+    border-radius: 12px;
+    object-fit: contain;
+    filter: saturate(0.88) contrast(0.96);
+}
+
+.wp-danubia-servicos .services-portrait::after {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, #332620, transparent 18%), linear-gradient(0deg, rgb(51 38 32 / 30%), transparent 18%);
+    pointer-events: none;
+    content: "";
+}
+
+@media (max-width: 600px) {
+    .wp-danubia-servicos .hero.services-hero {
+        min-height: 0;
+        gap: 0;
+    }
+    .wp-danubia-servicos .services-hero-copy.wrap {
+        grid-row: 2;
+        grid-column: 1;
+        padding-block: 0 24px;
+    }
+    .wp-danubia-servicos .hero.services-hero .eyebrow {
+        margin-bottom: 12px;
+    }
+    .wp-danubia-servicos .services-hero h1 {
+        font-size: clamp(42px, 11vw, 56px);
+    }
+    .wp-danubia-servicos .hero.services-hero .intro {
+        margin-top: 14px;
+    }
+    .wp-danubia-servicos .services-hero-actions {
+        gap: 6px 12px;
+        margin-top: 14px;
+    }
+    .wp-danubia-servicos .services-hero .hero-booking {
+        min-height: 46px;
+        padding-inline: 16px;
+        gap: 10px;
+    }
+    .wp-danubia-servicos .services-portrait {
+        position: relative;
+        inset: auto;
+        grid-row: 1;
+        grid-column: 1;
+        width: 100%;
+        height: clamp(205px, calc(100svh - 340px), 440px);
+    }
+    .wp-danubia-servicos .services-portrait::after {
+        background: linear-gradient(0deg, #332620, transparent 16%);
+    }
+}
+
+.wp-danubia-servicos .catalog {
+    padding-top: clamp(40px, 6vw, 82px);
+}
+
+.wp-danubia-servicos .section-heading {
+    margin-bottom: clamp(30px, 4vw, 48px);
+}
+
+.wp-danubia-servicos .service-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+    align-items: start;
+}
+
+.wp-danubia-servicos .service {
+    min-width: 0;
+    padding: 28px 30px;
+    border: 1px solid var(--line);
+    border-radius: 24px;
+    background: #f5eee8;
+}
+
+.wp-danubia-servicos .service>div {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+}
+
+.wp-danubia-servicos .service-hair {
+    grid-row: span 3;
+    background: var(--nude);
+}
+
+.wp-danubia-servicos .catalog-detail-link {
+    text-decoration: underline;
+    text-decoration-color: #b59884;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 4px;
+}
+
+.wp-danubia-servicos .catalog-detail-link span {
+    color: #715746;
+    font: 500 0.8em Manrope, sans-serif;
+}
+
+.wp-danubia-servicos .catalog-detail-link:hover {
+    color: #715746;
+}
+
+.wp-danubia-servicos .wrap.team-feature {
+    max-width: 824px;
+    padding-top: 0;
+    text-align: center;
+}
+
+.wp-danubia-servicos .team-feature h2 {
+    margin-bottom: 22px;
+    color: #695447;
+    font-size: clamp(25px, 4vw, 40px);
+}
+
+.wp-danubia-servicos .team-feature figure {
+    width: min(96%, 680px);
+    margin: 0 auto;
+}
+
+.wp-danubia-servicos .team-feature img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 22px 12px 22px 12px;
+    box-shadow: 0 10px 22px rgb(76 53 40 / 10%);
+}
+
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+    .wp-danubia-servicos .team-feature img {
+        transition: transform 280ms ease;
+    }
+    .wp-danubia-servicos .team-feature img:hover {
+        transform: translateY(-2px) scale(1.012);
+    }
+}
+
+.wp-danubia-servicos .team-feature figcaption {
+    margin-top: 10px;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.wp-danubia-servicos .wrap.haircut-feature {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: center;
+    gap: clamp(24px, 5vw, 72px);
+    width: calc(100% - 40px);
+    margin-bottom: clamp(28px, 4vw, 52px);
+    padding: clamp(28px, 5vw, 64px);
+    border-radius: 28px clamp(48px, 7vw, 86px) 28px clamp(48px, 7vw, 86px);
+    background: linear-gradient(145deg, #efe4db, #e8ddd4 65%, #e0d0c5);
+}
+
+.wp-danubia-servicos .haircut-feature-copy {
+    grid-column: 2;
+    grid-row: 1;
+}
+
+.wp-danubia-servicos .haircut-feature-copy p {
+    max-width: 34ch;
+    margin: 16px 0 24px;
+    color: var(--muted);
+}
+
+.wp-danubia-servicos .haircut-media {
+    grid-column: 1;
+    grid-row: 1;
+    --service-video-width: 320px;
+    --service-video-poster: url("https://espacodanubiasantos.com.br/wp-content/uploads/PASTA-DAS-MIDIAS/corte_masculino-capa.jpg");
+}
+
+.wp-danubia-servicos .manicure-media {
+    --service-video-width: 300px;
+    --service-video-poster: url("https://espacodanubiasantos.com.br/wp-content/uploads/PASTA-DAS-MIDIAS/espaco_manicure-capa.jpg");
+}
+
+.wp-danubia-servicos .mega-hair-media {
+    --service-video-width: 300px;
+    --service-video-poster: url("https://espacodanubiasantos.com.br/wp-content/uploads/PASTA-DAS-MIDIAS/mega-hair-servicos-capa.jpg");
+}
+
+.wp-danubia-servicos .service-video-frame {
+    position: relative;
+    isolation: isolate;
+    width: min(100%, calc(var(--service-video-width) + 24px));
+    justify-self: center;
+    margin: 0;
+    padding: 12px;
+    overflow: hidden;
+    border: 1px solid var(--line);
+    border-radius: 24px;
+    background: #f5ebe3;
+    box-shadow: 0 8px 24px rgb(76 53 40 / 8%);
+}
+
+.wp-danubia-servicos .service-video-frame::before {
+    position: absolute;
+    z-index: -1;
+    inset: -16px;
+    background: var(--service-video-poster) center / cover no-repeat;
+    filter: blur(18px) saturate(0.7);
+    opacity: 0.19;
+    content: "";
+}
+
+.wp-danubia-servicos .service-video-frame video {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 9/16;
+    border-radius: 12px;
+    background: var(--nude);
+    object-fit: contain;
+}
+
+.wp-danubia-servicos .wrap:is(.manicure-feature,
+.mega-hair-feature) {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: center;
+    gap: clamp(24px, 5vw, 72px);
+    width: calc(100% - 40px);
+    padding: clamp(28px, 6vw, 80px);
+    border-radius: clamp(48px, 7vw, 86px) 28px clamp(48px, 7vw, 86px) 28px;
+    background: linear-gradient(135deg, #f5ebe3, #eee3da);
+}
+
+.wp-danubia-servicos .wrap.mega-hair-feature {
+    border-radius: 28px clamp(48px, 7vw, 86px) 28px clamp(48px, 7vw, 86px);
+    background: linear-gradient(145deg, #eee2d8, #e4d5c9);
+}
+
+.wp-danubia-servicos .mega-hair-feature+.manicure-feature {
+    margin-top: clamp(28px, 4vw, 52px);
+}
+
+.wp-danubia-servicos .manicure-feature+.contact-grid {
+    margin-top: clamp(32px, 5vw, 64px);
+}
+
+.wp-danubia-servicos .manicure-feature-intro,
+.wp-danubia-servicos .service-feature-intro {
+    max-width: 39ch;
+    margin: 18px 0 22px;
+    color: var(--muted);
+}
+
+@media (max-width: 600px) {
+    .wp-danubia-servicos .wrap.haircut-feature {
+        grid-template-columns: minmax(0, 1fr);
+        width: calc(100% - 32px);
+    }
+    .wp-danubia-servicos .haircut-feature-copy,
+    .wp-danubia-servicos .haircut-media {
+        grid-area: auto;
+    }
+    .wp-danubia-servicos .wrap:is(.manicure-feature,
+    .mega-hair-feature) {
+        grid-template-columns: minmax(0, 1fr);
+        width: calc(100% - 32px);
+    }
+}
+
+.wp-danubia-servicos .text-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    min-height: 44px;
+    border-bottom: 1px solid #bda28f;
+    font-size: 12px;
+}
+
+.wp-danubia-servicos .catalog-booking-link {
+    display: inline-flex;
+    align-items: center;
+    flex-shrink: 0;
+    min-height: 44px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #715746;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.wp-danubia-servicos .catalog-booking-link:hover,
+.wp-danubia-servicos .catalog-booking-link:focus-visible {
+    color: var(--ink);
+}
+
+.wp-danubia-servicos .hair-list {
+    list-style: none;
+    padding: 0;
+    margin: 26px 0 0;
+}
+
+.wp-danubia-servicos .hair-list li {
+    padding: 10px 0;
+    border-top: 1px solid #d8c8bb;
+    font-size: 17px;
+    font-weight: 400;
+    color: #493c34;
+    line-height: 1.6;
+}
+
+.wp-danubia-servicos .contact-grid {
+    display: grid;
+    grid-template-columns: 1.1fr 0.8fr 1.1fr;
+    gap: 32px;
+    border-top: 1px solid var(--line);
+    padding-block: 36px;
+}
+
+.wp-danubia-servicos .contact-grid .eyebrow {
+    margin-bottom: 10px;
+}
+
+.wp-danubia-servicos .contact-grid a {
+    overflow-wrap: anywhere;
+}
+
+.wp-danubia-servicos address {
+    font-style: normal;
+    color: var(--muted);
+}
+
+.wp-danubia-servicos footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+    background: var(--ink);
+    color: var(--paper);
+    padding: 26px 32px;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.wp-danubia-servicos .skip {
+    position: absolute;
+    top: -100px;
+}
+
+.wp-danubia-servicos .skip:focus {
+    top: 8px;
+    padding: 12px;
+    background: var(--paper);
+    z-index: 20;
+}
+
+@media (max-width: 900px) {
+    .wp-danubia-servicos header {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+    .wp-danubia-servicos .brand img {
+        width: 180px;
+    }
+    .wp-danubia-servicos header>.button {
+        margin-left: auto;
+    }
+    .wp-danubia-servicos nav {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+    }
+    .wp-danubia-servicos .hero {
+        gap: 32px;
+    }
+    .wp-danubia-servicos .service {
+        padding: 24px;
+    }
+    .wp-danubia-servicos .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+}
+
+@media (max-width: 600px) {
+    .wp-danubia-servicos header {
+        padding: 16px 20px;
+    }
+    .wp-danubia-servicos .brand img {
+        width: 155px;
+    }
+    .wp-danubia-servicos header>.button {
+        font-size: 10px;
+        padding: 10px 14px;
+        gap: 8px;
+    }
+    .wp-danubia-servicos .menu {
+        display: block;
+        width: 44px;
+        height: 44px;
+        border: 1px solid var(--line);
+        border-radius: 50%;
+        background: transparent;
+        font-size: 20px;
+    }
+    .wp-danubia-servicos.js nav {
+        display: none;
+    }
+    .wp-danubia-servicos.js nav.open {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px 22px;
+    }
+    .wp-danubia-servicos .wrap {
+        padding: 36px 22px;
+    }
+    .wp-danubia-servicos .hero {
+        grid-template-columns: 1fr;
+        gap: 28px;
+        padding-top: 20px;
+    }
+    .wp-danubia-servicos .service-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+    .wp-danubia-servicos .service-hair {
+        grid-row: auto;
+    }
+    .wp-danubia-servicos .service {
+        padding: 24px;
+        border-radius: 22px;
+    }
+    .wp-danubia-servicos .hair-list li {
+        font-size: 16px;
+    }
+    .wp-danubia-servicos .contact-grid {
+        padding-block: 30px;
+    }
+    .wp-danubia-servicos footer {
+        padding-inline: 22px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .wp-danubia-servicos {
+        scroll-behavior: auto;
+    }
+}
+
+
+/* Ajustes de proporção e interação em diferentes telas. */
+
+.wp-danubia-servicos {
+    scroll-padding-top: 24px;
+}
+
+.wp-danubia-servicos button {
+    font: inherit;
+    cursor: pointer;
+    color: inherit;
+}
+
+.wp-danubia-servicos a,
+.wp-danubia-servicos button {
+    -webkit-tap-highlight-color: transparent;
+}
+
+.wp-danubia-servicos .button {
+    transition: background-color 0.2s, color 0.2s, border-color 0.2s;
+}
+
+.wp-danubia-servicos .hero-booking {
+    margin-top: 28px;
+    min-height: 52px;
+    padding-inline: 28px;
+    font-size: 13px;
+}
+
+.wp-danubia-servicos .hero,
+.wp-danubia-servicos .service-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.wp-danubia-servicos .hero>*,
+.wp-danubia-servicos .contact-grid>* {
+    min-width: 0;
+}
+
+.wp-danubia-servicos .service-grid {
+    align-items: stretch;
+}
+
+.wp-danubia-servicos .service>div {
+    min-width: 0;
+}
+
+.wp-danubia-servicos .service h3 {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.wp-danubia-servicos .contact-grid .text-link {
+    max-width: 100%;
+}
+
+.wp-danubia-servicos footer a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+}
+
+.wp-danubia-servicos footer .privacy-link {
+    min-height: 30px;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.wp-danubia-servicos footer .footer-credits {
+    display: grid;
+    justify-items: center;
+}
+
+@media (min-width: 601px) and (max-width: 900px) {
+    .wp-danubia-servicos .wrap {
+        padding-inline: 28px;
+    }
+    .wp-danubia-servicos .hero {
+        gap: 28px;
+    }
+    .wp-danubia-servicos .service {
+        padding: 22px;
+    }
+    .wp-danubia-servicos .service h3 {
+        font-size: 34px;
+    }
+    .wp-danubia-servicos .service>div {
+        gap: 12px;
+    }
+    .wp-danubia-servicos .contact-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 28px;
+    }
+    .wp-danubia-servicos .contact-grid>div:last-child {
+        grid-column: 1/-1;
+    }
+}
+
+@media (max-width: 600px) {
+    .wp-danubia-servicos header {
+        gap: 16px;
+        justify-content: space-between;
+    }
+    .wp-danubia-servicos header>.button {
+        display: none;
+    }
+    .wp-danubia-servicos .brand img {
+        width: 170px;
+    }
+    .wp-danubia-servicos .menu {
+        flex-shrink: 0;
+        line-height: 1;
+    }
+    .wp-danubia-servicos.js nav.open {
+        justify-content: flex-start;
+        padding-top: 12px;
+        border-top: 1px solid var(--line);
+    }
+    .wp-danubia-servicos nav a {
+        min-height: 44px;
+        display: inline-flex;
+        align-items: center;
+    }
+    .wp-danubia-servicos .hero,
+    .wp-danubia-servicos .service-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+    .wp-danubia-servicos .hero-booking {
+        margin-top: 24px;
+        max-width: 100%;
+    }
+    .wp-danubia-servicos .service h3 {
+        font-size: clamp(29px, 7vw, 36px);
+    }
+    .wp-danubia-servicos .service>div {
+        gap: 12px;
+    }
+    .wp-danubia-servicos .contact-grid {
+        gap: 24px;
+    }
+}
+
+@media (max-width: 360px) {
+    .wp-danubia-servicos header {
+        padding-inline: 18px;
+    }
+    .wp-danubia-servicos .wrap {
+        padding-inline: 18px;
+    }
+    .wp-danubia-servicos .service {
+        padding: 20px;
+    }
+    .wp-danubia-servicos .service h3 {
+        font-size: 29px;
+    }
+    .wp-danubia-servicos .hair-list li {
+        font-size: 15px;
+    }
+    .wp-danubia-servicos .eyebrow {
+        letter-spacing: 1.3px;
+    }
+}
+
+
+/* Respostas visuais leves, sem movimento contínuo. */
+
+.wp-danubia-servicos .service {
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.wp-danubia-servicos .service:focus-within {
+    border-color: #bca18d;
+}
+
+.wp-danubia-servicos .button span {
+    display: inline-block;
+    transition: transform 0.2s;
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .wp-danubia-servicos .service:hover {
+        border-color: #c8b29f;
+        box-shadow: 0 6px 18px #493c3408;
+    }
+    .wp-danubia-servicos .button:hover span {
+        transform: translate(2px, -2px);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .wp-danubia-servicos .service,
+    .wp-danubia-servicos .button span {
+        transition: none;
+    }
+    .wp-danubia-servicos .button:hover span {
+        transform: none;
+    }
+}
+
+
+/* Acabamento final da abertura e da leitura. */
+
+.wp-danubia-servicos .hero .eyebrow {
+    font-size: clamp(12px, 1.1vw, 14px);
+    font-weight: 500;
+    letter-spacing: 1.8px;
+    line-height: 1.6;
+    margin-bottom: 22px;
+    color: #695447;
+}
+
+.wp-danubia-servicos h1,
+.wp-danubia-servicos h2,
+.wp-danubia-servicos h3 {
+    text-wrap: balance;
+}
+
+.wp-danubia-servicos .hero .intro {
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.wp-danubia-servicos .hair-list li:last-child {
+    padding-bottom: 0;
+}
+
+.wp-danubia-servicos .service:focus-within {
+    box-shadow: 0 0 0 1px #bca18d;
+}
+
+.wp-danubia-servicos nav a {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+}
+
+.wp-danubia-servicos footer .footer-brand {
+    font-size: 11px;
+    letter-spacing: 1.3px;
+}
+
+@media (max-width: 600px) {
+    .wp-danubia-servicos .hero .eyebrow {
+        font-size: 12px;
+        letter-spacing: 1.5px;
+        margin-bottom: 18px;
+    }
+    .wp-danubia-servicos .hero .intro {
+        font-size: 14px;
+    }
+}
+
+.wp-danubia-servicos footer .mapin-credit {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    white-space: nowrap;
+    font-size: 11px;
+    letter-spacing: 0;
+    line-height: 1.6;
+}
+
+
+/* SUBMENU SERVIÇOS — colar ao final do CSS adicional do WordPress.
+ * Requer o nav do arquivo submenu-servicos-wordpress.html.
+ * A opção Mega hair aponta para /mega-hair/.
+ */
+
+.wp-danubia-servicos header.danubia-header .nav-services {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 2px;
+}
+
+.wp-danubia-servicos header.danubia-header .nav-disclosure {
+    position: static;
+    padding: 0;
+    margin: 0;
+    border: 0;
+}
+
+.wp-danubia-servicos header.danubia-header .nav-disclosure summary {
+    display: grid;
+    place-items: center;
+    width: 36px;
+    min-height: 44px;
+    margin: 0;
+    padding: 0;
+    border-radius: 12px;
+    color: #826653;
+    list-style: none;
+    cursor: pointer;
+}
+
+.wp-danubia-servicos header.danubia-header .nav-disclosure summary::-webkit-details-marker {
+    display: none;
+}
+
+.wp-danubia-servicos header.danubia-header .nav-disclosure summary::after {
+    content: none;
+}
+
+.wp-danubia-servicos header.danubia-header .nav-disclosure summary:hover {
+    background: #eee3da;
+}
+
+.wp-danubia-servicos header.danubia-header .nav-disclosure summary:focus-visible {
+    outline: 2px solid #826653;
+    outline-offset: 4px;
+}
+
+.wp-danubia-servicos header.danubia-header .nav-disclosure[open] summary .submenu-chevron {
+    transform: rotate(180deg);
+}
+
+.wp-danubia-servicos header.danubia-header .submenu-panel {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    z-index: 50;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    min-width: 195px;
+    padding: 8px 16px;
+    gap: 0;
+    border: 1px solid #e1d4ca;
+    border-radius: 14px;
+    background: #faf6f2;
+    box-shadow: 0 12px 28px #493b3114;
+}
+
+.wp-danubia-servicos header.danubia-header .nav-disclosure:not([open]) .submenu-panel {
+    display: none;
+}
+
+.wp-danubia-servicos header.danubia-header .submenu-panel a {
+    display: inline-flex;
+    align-items: center;
+    width: 100%;
+    min-height: 44px;
+    padding: 8px 0;
+    font-size: 12px;
+    line-height: 1.5;
+    white-space: normal;
+}
+
+.wp-danubia-servicos header.danubia-header .submenu-panel a:hover {
+    color: #826653;
+}
+
+@media (max-width: 1100px) {
+    .wp-danubia-servicos header.danubia-header .nav-services {
+        flex-wrap: wrap;
+        width: 100%;
+    }
+    .wp-danubia-servicos header.danubia-header .nav-disclosure[open] {
+        display: block;
+    }
+    .wp-danubia-servicos header.danubia-header .submenu-panel {
+        position: static;
+        width: 100%;
+        flex-basis: 100%;
+        min-width: 0;
+        margin-bottom: 10px;
+        box-shadow: none;
+    }
+}
+
+
+/* SERVIÇOS: texto e seta formam um único controle para abrir as opções. */
+
+.wp-danubia-servicos header.danubia-header nav .nav-services>.nav-disclosure>summary {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 9px;
+    width: auto;
+    min-width: 0;
+    min-height: 44px;
+    margin: 0;
+    padding: 8px 0;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    color: inherit;
+    font: 400 12px/1.5 Arial, sans-serif;
+    list-style: none;
+    cursor: pointer;
+}
+
+.wp-danubia-servicos header.danubia-header nav .nav-services>.nav-disclosure>summary::-webkit-details-marker {
+    display: none;
+}
+
+.wp-danubia-servicos header.danubia-header nav .nav-services>.nav-disclosure>summary::after {
+    content: none;
+}
+
+.wp-danubia-servicos header.danubia-header nav .nav-services>.nav-disclosure>summary .services-label {
+    transform: none;
+}
+
+.wp-danubia-servicos header.danubia-header nav .nav-services>.nav-disclosure>summary .submenu-chevron {
+    color: #826653;
+    transition: transform .2s ease;
+}
+
+.wp-danubia-servicos header.danubia-header nav .nav-services>.nav-disclosure[open]>summary {
+    color: #826653;
+}
+
+.wp-danubia-servicos header.danubia-header nav .nav-services>.nav-disclosure[open]>summary .submenu-chevron {
+    transform: rotate(180deg);
+}
+
+.wp-danubia-servicos header.danubia-header nav .nav-services>.nav-disclosure>summary:hover {
+    color: #826653;
+    background: transparent;
+}
+
+.wp-danubia-servicos header.danubia-header nav .nav-services>.nav-disclosure>summary:focus-visible {
+    outline: 2px solid #826653;
+    outline-offset: 4px;
+    border-radius: 4px;
+}
+
+@media (max-width: 1100px) {
+    .wp-danubia-servicos header.danubia-header nav .nav-services>.nav-disclosure {
+        width: 100%;
+    }
+    .wp-danubia-servicos header.danubia-header nav .nav-services>.nav-disclosure>summary {
+        width: 100%;
+        min-height: 48px;
+        justify-content: space-between;
+        font-size: 14px;
+    }
+    .wp-danubia-servicos header.danubia-header nav .nav-services .submenu-panel {
+        margin-top: 2px;
+        padding: 6px 16px;
+        background: #f5eee8;
+    }
+}
+
+@container mega-page (max-width: 1100px) {
+    .wp-danubia-servicos header.danubia-header nav .nav-services>.nav-disclosure {
+        width: 100%;
+    }
+    .wp-danubia-servicos header.danubia-header nav .nav-services>.nav-disclosure>summary {
+        width: 100%;
+        min-height: 48px;
+        justify-content: space-between;
+        font-size: 14px;
+    }
+    .wp-danubia-servicos header.danubia-header nav .nav-services .submenu-panel {
+        margin-top: 2px;
+        padding: 6px 16px;
+        background: #f5eee8;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .wp-danubia-servicos header.danubia-header nav .nav-services>.nav-disclosure>summary .submenu-chevron {
+        transition: none;
+    }
+}
+
+
+/* Submenu sempre vertical, inclusive em temas WordPress que usam flex nas listas. */
+
+.wp-danubia-servicos header.danubia-header #main-navigation .nav-disclosure[open] {
+    display: block !important;
+}
+
+.wp-danubia-servicos header.danubia-header #main-navigation .nav-disclosure[open]>.submenu-panel {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-auto-flow: row;
+    align-items: stretch;
+    gap: 0;
+}
+
+.wp-danubia-servicos header.danubia-header #main-navigation .submenu-panel>a {
+    display: flex !important;
+    align-items: center;
+    width: 100%;
+    min-width: 0;
+    min-height: 44px;
+    margin: 0;
+    float: none;
+    white-space: normal;
+}
+
+
+/* Mantém os links do submenu acionáveis, inclusive quando a página está ativa. */
+
+.wp-danubia-servicos header.danubia-header #main-navigation .submenu-panel>a[href] {
+    position: relative;
+    z-index: 1;
+    pointer-events: auto !important;
+    cursor: pointer !important;
+}
+
+.wp-danubia-servicos header.danubia-header #main-navigation .submenu-panel>a[href]:hover,
+.wp-danubia-servicos header.danubia-header #main-navigation .submenu-panel>a[href]:focus-visible {
+    color: #826653;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+
+/* Todos os serviços: toda a linha é um link, incluindo texto e seta. */
+
+.wp-danubia-servicos header.danubia-header #main-navigation .submenu-panel>a.submenu-link {
+    display: flex !important;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    width: 100%;
+    min-height: 48px;
+    padding: 12px 8px;
+    border-radius: 8px;
+    pointer-events: auto !important;
+    cursor: pointer !important;
+    text-decoration: none;
+}
+
+.wp-danubia-servicos header.danubia-header #main-navigation .submenu-panel>a.submenu-link>span {
+    pointer-events: none;
+}
+
+.wp-danubia-servicos header.danubia-header #main-navigation .submenu-panel>a.submenu-link>span:last-child {
+    flex-shrink: 0;
+    color: #826653;
+}
+
+.wp-danubia-servicos header.danubia-header #main-navigation .submenu-panel>a.submenu-link:hover,
+.wp-danubia-servicos header.danubia-header #main-navigation .submenu-panel>a.submenu-link:focus-visible {
+    background: #eee3da;
+    color: #493b31;
+}
+
+
+/* Lista completa de serviços, preservando a paleta do cabeçalho. */
+
+.wp-danubia-servicos header.danubia-header #main-navigation .nav-disclosure[open]>.submenu-panel {
+    display: flex !important;
+    flex-direction: column !important;
+    width: 280px;
+    max-width: calc(100vw - 40px);
+    max-height: min(70vh, 620px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+}
+
+.wp-danubia-servicos header.danubia-header #main-navigation .submenu-panel>a.submenu-featured {
+    color: #826653;
+    background: #eee3da;
+    font-weight: 600;
+    border-radius: 8px;
+}
+
+.wp-danubia-servicos header.danubia-header #main-navigation .submenu-panel>a {
+    box-sizing: border-box;
+    flex-shrink: 0;
+}
+
+.wp-danubia-servicos main [id] {
+    scroll-margin-top: 120px;
+}
+
+@media (max-width: 1100px) {
+    .wp-danubia-servicos header.danubia-header nav.open {
+        flex-direction: column !important;
+        flex-wrap: nowrap !important;
+        align-items: stretch !important;
+        max-height: calc(100dvh - 140px - env(safe-area-inset-bottom, 0px));
+        overflow-y: auto;
+        overscroll-behavior: contain;
+    }
+    .wp-danubia-servicos header.danubia-header #main-navigation .nav-disclosure[open]>.submenu-panel {
+        position: static;
+        box-sizing: border-box;
+        width: 100%;
+        max-width: none;
+        max-height: none;
+        overflow: visible;
+        box-shadow: none;
+    }
+    .wp-danubia-servicos header.danubia-header #main-navigation .submenu-chevron {
+        display: none;
+    }
+}
+
+.wp-danubia-servicos main [id] {
+    scroll-margin-top: 120px;
+}
+
+
+/* BEGIN SHARED HEADER */
+
+
+/* CABEÇALHO COMPARTILHADO — fonte: styles/header.css. */
+
+
+/* CABEÇALHO PADRÃO: mesma navegação em todas as páginas. */
+
+.wp-danubia-servicos header.danubia-header {
+    box-sizing: border-box;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 32px;
+    gap: 24px;
+    z-index: 30;
+}
+
+.wp-danubia-servicos header.danubia-header .brand {
+    display: block;
+    flex: 0 1 210px;
+    min-width: 0;
+}
+
+.wp-danubia-servicos header.danubia-header .brand img {
+    display: block;
+    width: 210px;
+    max-width: 100%;
+    height: auto;
+}
+
+.wp-danubia-servicos header.danubia-header nav {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    width: auto;
+    order: 0;
+}
+
+.wp-danubia-servicos header.danubia-header nav a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    font: 400 12px/1.5 Arial, sans-serif;
+    text-decoration: none;
+    color: inherit;
+}
+
+.wp-danubia-servicos header.danubia-header>.button {
+    flex: 0 0 auto;
+    margin: 0;
+    order: 0;
+}
+
+.wp-danubia-servicos header.danubia-header .menu {
+    display: none;
+    position: relative;
+    flex: 0 0 44px;
+    width: 44px;
+    height: 44px;
+    min-height: 44px;
+    padding: 0;
+    margin: 0 0 0 auto;
+    border: 1px solid #cdb9a9;
+    border-radius: 50%;
+    background: transparent;
+    box-shadow: none;
+    color: #493b31;
+    font-size: 0 !important;
+    line-height: 0;
+    cursor: pointer;
+}
+
+.wp-danubia-servicos header.danubia-header .menu::before,
+.wp-danubia-servicos header.danubia-header .menu::after {
+    content: "";
+    position: absolute;
+    left: 12px;
+    top: 21px;
+    width: 18px;
+    height: 1px;
+    background: currentColor;
+    transform: translateY(-3px);
+    transition: transform .2s ease;
+}
+
+.wp-danubia-servicos header.danubia-header .menu::after {
+    transform: translateY(3px);
+}
+
+.wp-danubia-servicos header.danubia-header .menu[aria-expanded="true"]::before {
+    transform: rotate(45deg);
+}
+
+.wp-danubia-servicos header.danubia-header .menu[aria-expanded="true"]::after {
+    transform: rotate(-45deg);
+}
+
+.wp-danubia-servicos header.danubia-header .menu:hover {
+    background: #eee3da;
+}
+
+.wp-danubia-servicos header.danubia-header .menu:focus-visible {
+    outline: 2px solid #826653;
+    outline-offset: 4px;
+}
+
+@media (max-width: 1100px) {
+    .wp-danubia-servicos header.danubia-header {
+        gap: 16px;
+        padding: 16px 28px;
+    }
+    .wp-danubia-servicos header.danubia-header .menu {
+        display: block;
+    }
+    .wp-danubia-servicos header.danubia-header nav,
+    .wp-danubia-servicos header.danubia-header nav:not(.open) {
+        display: none;
+    }
+    .wp-danubia-servicos header.danubia-header nav.open {
+        box-sizing: border-box;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        width: 100%;
+        max-width: none;
+        margin: 0;
+        padding: 12px 28px 20px;
+        gap: 0;
+        background: #faf6f2;
+        border-top: 1px solid #e1d4ca;
+        border-radius: 0 0 20px 20px;
+        box-shadow: 0 12px 20px #493b3110;
+    }
+    .wp-danubia-servicos header.danubia-header nav a {
+        padding: 10px 0;
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 600px) {
+    .wp-danubia-servicos header.danubia-header {
+        padding: 16px 20px;
+    }
+    .wp-danubia-servicos header.danubia-header>.button {
+        display: none !important;
+    }
+    .wp-danubia-servicos header.danubia-header .brand {
+        flex-basis: 170px;
+    }
+    .wp-danubia-servicos header.danubia-header .brand img {
+        width: 170px;
+    }
+    .wp-danubia-servicos header.danubia-header nav.open {
+        padding-inline: 20px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .wp-danubia-servicos header.danubia-header .menu::before,
+    .wp-danubia-servicos header.danubia-header .menu::after {
+        transition: none;
+    }
+}
+
+
+/* Mega hair fica dentro do submenu de Serviços. */
+
+.wp-danubia-servicos nav .nav-services {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 2px;
+}
+
+.wp-danubia-servicos nav .nav-disclosure {
+    position: static;
+    border: 0;
+    margin: 0;
+    padding: 0;
+}
+
+.wp-danubia-servicos nav .nav-disclosure>summary {
+    display: grid;
+    place-items: center;
+    width: 36px;
+    min-height: 44px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    cursor: pointer;
+    color: #826653;
+    border-radius: 12px;
+}
+
+.wp-danubia-servicos nav .nav-disclosure>summary::-webkit-details-marker {
+    display: none;
+}
+
+.wp-danubia-servicos nav .nav-disclosure>summary::after {
+    content: none;
+}
+
+.wp-danubia-servicos nav .nav-disclosure>summary:hover {
+    background: #eee3da;
+}
+
+.wp-danubia-servicos nav .nav-disclosure>summary:focus-visible {
+    outline: 2px solid #826653;
+    outline-offset: 2px;
+}
+
+.wp-danubia-servicos nav .nav-disclosure[open]>summary .submenu-chevron {
+    transform: rotate(180deg);
+}
+
+.wp-danubia-servicos nav .nav-disclosure .submenu-panel {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    z-index: 50;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    min-width: 195px;
+    padding: 10px 16px;
+    gap: 0;
+    background: #faf6f2;
+    border: 1px solid #e1d4ca;
+    border-radius: 14px;
+    box-shadow: 0 12px 28px #493b3114;
+}
+
+.wp-danubia-servicos nav .nav-disclosure:not([open]) .submenu-panel {
+    display: none;
+}
+
+.wp-danubia-servicos nav .nav-disclosure .submenu-panel a {
+    width: 100%;
+    min-height: 44px;
+    padding: 10px 0;
+    white-space: nowrap;
+}
+
+.wp-danubia-servicos nav .nav-disclosure .submenu-panel a:hover {
+    color: #826653;
+}
+
+@media (max-width: 1100px) {
+    .wp-danubia-servicos nav .nav-services {
+        flex-wrap: wrap;
+        width: 100%;
+    }
+    .wp-danubia-servicos nav .nav-disclosure[open] {
+        display: block;
+    }
+    .wp-danubia-servicos nav .nav-disclosure .submenu-panel {
+        position: static;
+        flex-basis: 100%;
+        width: 100%;
+        min-width: 0;
+        margin-bottom: 10px;
+        padding: 4px 16px;
+        box-shadow: none;
+        border-radius: 12px;
+    }
+}
+
+
+/* SERVIÇOS: texto e seta formam um único controle para abrir as opções. */
+
+.wp-danubia-servicos header.danubia-header nav .nav-services>.nav-disclosure>summary {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 9px;
+    width: auto;
+    min-width: 0;
+    min-height: 44px;
+    margin: 0;
+    padding: 8px 0;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    color: inherit;
+    font: 400 12px/1.5 Arial, sans-serif;
+    list-style: none;
+    cursor: pointer;
+}
+
+.wp-danubia-servicos header.danubia-header nav .nav-services>.nav-disclosure>summary::-webkit-details-marker {
+    display: none;
+}
+
+.wp-danubia-servicos header.danubia-header nav .nav-services>.nav-disclosure>summary::after {
+    content: none;
+}
+
+.wp-danubia-servicos header.danubia-header nav .nav-services>.nav-disclosure>summary .services-label {
+    transform: none;
+}
+
+.wp-danubia-servicos header.danubia-header nav .nav-services>.nav-disclosure>summary .submenu-chevron {
+    color: #826653;
+    transition: transform .2s ease;
+}
+
+.wp-danubia-servicos header.danubia-header nav .nav-services>.nav-disclosure[open]>summary {
+    color: #826653;
+}
+
+.wp-danubia-servicos header.danubia-header nav .nav-services>.nav-disclosure[open]>summary .submenu-chevron {
+    transform: rotate(180deg);
+}
+
+.wp-danubia-servicos header.danubia-header nav .nav-services>.nav-disclosure>summary:hover {
+    color: #826653;
+    background: transparent;
+}
+
+.wp-danubia-servicos header.danubia-header nav .nav-services>.nav-disclosure>summary:focus-visible {
+    outline: 2px solid #826653;
+    outline-offset: 4px;
+    border-radius: 4px;
+}
+
+@media (max-width: 1100px) {
+    .wp-danubia-servicos header.danubia-header nav .nav-services>.nav-disclosure {
+        width: 100%;
+    }
+    .wp-danubia-servicos header.danubia-header nav .nav-services>.nav-disclosure>summary {
+        width: 100%;
+        min-height: 48px;
+        justify-content: space-between;
+        font-size: 14px;
+    }
+    .wp-danubia-servicos header.danubia-header nav .nav-services .submenu-panel {
+        margin-top: 2px;
+        padding: 6px 16px;
+        background: #f5eee8;
+    }
+}
+
+@container mega-page (max-width: 1100px) {
+    .wp-danubia-servicos header.danubia-header nav .nav-services>.nav-disclosure {
+        width: 100%;
+    }
+    .wp-danubia-servicos header.danubia-header nav .nav-services>.nav-disclosure>summary {
+        width: 100%;
+        min-height: 48px;
+        justify-content: space-between;
+        font-size: 14px;
+    }
+    .wp-danubia-servicos header.danubia-header nav .nav-services .submenu-panel {
+        margin-top: 2px;
+        padding: 6px 16px;
+        background: #f5eee8;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .wp-danubia-servicos header.danubia-header nav .nav-services>.nav-disclosure>summary .submenu-chevron {
+        transition: none;
+    }
+}
+
+
+/* Submenu sempre vertical, inclusive em temas WordPress que usam flex nas listas. */
+
+.wp-danubia-servicos header.danubia-header #main-navigation .nav-disclosure[open] {
+    display: block !important;
+}
+
+.wp-danubia-servicos header.danubia-header #main-navigation .nav-disclosure[open]>.submenu-panel {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-auto-flow: row;
+    align-items: stretch;
+    gap: 0;
+}
+
+.wp-danubia-servicos header.danubia-header #main-navigation .submenu-panel>a {
+    display: flex !important;
+    align-items: center;
+    width: 100%;
+    min-width: 0;
+    min-height: 44px;
+    margin: 0;
+    float: none;
+    white-space: normal;
+}
+
+
+/* Mantém os links do submenu acionáveis, inclusive quando a página está ativa. */
+
+.wp-danubia-servicos header.danubia-header #main-navigation .submenu-panel>a[href] {
+    position: relative;
+    z-index: 1;
+    pointer-events: auto !important;
+    cursor: pointer !important;
+}
+
+.wp-danubia-servicos header.danubia-header #main-navigation .submenu-panel>a[href]:hover,
+.wp-danubia-servicos header.danubia-header #main-navigation .submenu-panel>a[href]:focus-visible {
+    color: #826653;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+
+/* Todos os serviços: toda a linha é um link, incluindo texto e seta. */
+
+.wp-danubia-servicos header.danubia-header #main-navigation .submenu-panel>a.submenu-link {
+    display: flex !important;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    width: 100%;
+    min-height: 48px;
+    padding: 12px 8px;
+    border-radius: 8px;
+    pointer-events: auto !important;
+    cursor: pointer !important;
+    text-decoration: none;
+}
+
+.wp-danubia-servicos header.danubia-header #main-navigation .submenu-panel>a.submenu-link>span {
+    pointer-events: none;
+}
+
+.wp-danubia-servicos header.danubia-header #main-navigation .submenu-panel>a.submenu-link>span:last-child {
+    flex-shrink: 0;
+    color: #826653;
+}
+
+.wp-danubia-servicos header.danubia-header #main-navigation .submenu-panel>a.submenu-link:hover,
+.wp-danubia-servicos header.danubia-header #main-navigation .submenu-panel>a.submenu-link:focus-visible {
+    background: #eee3da;
+    color: #493b31;
+}
+
+
+/* Lista completa de serviços, preservando a paleta do cabeçalho. */
+
+.wp-danubia-servicos header.danubia-header #main-navigation .nav-disclosure[open]>.submenu-panel {
+    display: flex !important;
+    flex-direction: column !important;
+    width: 280px;
+    max-width: calc(100vw - 40px);
+    max-height: min(70vh, 620px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+}
+
+.wp-danubia-servicos header.danubia-header #main-navigation .submenu-panel>a.submenu-featured {
+    color: #826653;
+    background: #eee3da;
+    font-weight: 600;
+    border-radius: 8px;
+}
+
+.wp-danubia-servicos header.danubia-header #main-navigation .submenu-panel>a {
+    box-sizing: border-box;
+    flex-shrink: 0;
+}
+
+.wp-danubia-servicos main [id] {
+    scroll-margin-top: 120px;
+}
+
+@media (max-width: 1100px) {
+    .wp-danubia-servicos header.danubia-header nav.open {
+        flex-direction: column !important;
+        flex-wrap: nowrap !important;
+        align-items: stretch !important;
+        max-height: calc(100dvh - 140px - env(safe-area-inset-bottom, 0px));
+        overflow-y: auto;
+        overscroll-behavior: contain;
+    }
+    .wp-danubia-servicos header.danubia-header #main-navigation .nav-disclosure[open]>.submenu-panel {
+        position: static;
+        box-sizing: border-box;
+        width: 100%;
+        max-width: none;
+        max-height: none;
+        overflow: visible;
+        box-shadow: none;
+    }
+    .wp-danubia-servicos header.danubia-header #main-navigation .submenu-chevron {
+        display: none;
+    }
+}
+
+
+/* HEADER HOME UNIFICADO: aplicar por último em todas as páginas. */
+
+.wp-danubia-servicos header.danubia-header {
+    background: #f8f1eb;
+    color: #191715;
+    font: 400 14px/1.8 "Manrope", Arial, sans-serif;
+    box-shadow: 0 8px 20px -16px #442d1f3d;
+    border: 0;
+    border-radius: 0;
+}
+
+.wp-danubia-servicos header.danubia-header,
+.wp-danubia-servicos header.danubia-header * {
+    box-sizing: border-box;
+}
+
+.wp-danubia-servicos header.danubia-header .brand {
+    padding: 0;
+    margin: 0;
+    border: 0;
+}
+
+.wp-danubia-servicos header.danubia-header .brand img {
+    height: auto;
+    max-height: none;
+    object-fit: contain;
+}
+
+.wp-danubia-servicos header.danubia-header nav {
+    margin: 0;
+    padding: 0;
+    color: #191715;
+}
+
+.wp-danubia-servicos header.danubia-header nav a {
+    letter-spacing: normal;
+    text-transform: none;
+    text-decoration: none;
+    opacity: 1;
+}
+
+.wp-danubia-servicos header.danubia-header nav a[aria-current] {
+    pointer-events: auto;
+}
+
+.wp-danubia-servicos header.danubia-header>a.button.small {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 12px 18px;
+    gap: 16px;
+    border: 1px solid #191715;
+    border-radius: 12px;
+    background: #191715;
+    color: #f8f1eb;
+    font: 400 12px/1.5 "Manrope", Arial, sans-serif;
+    letter-spacing: normal;
+    text-transform: none;
+    text-decoration: none;
+    white-space: nowrap;
+    box-shadow: none;
+}
+
+.wp-danubia-servicos header.danubia-header>a.button.small:hover {
+    background: #39302a;
+}
+
+.wp-danubia-servicos header.danubia-header>a.button.small span {
+    font-size: 21px;
+    line-height: 1;
+}
+
+.wp-danubia-servicos header.danubia-header #main-navigation .services-label {
+    font: inherit;
+}
+
+.wp-danubia-servicos header.danubia-header #main-navigation .submenu-panel a {
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.wp-danubia-servicos header.danubia-header #main-navigation .nav-disclosure:not([open])>.submenu-panel {
+    display: none !important;
+}
+
+@media (max-width: 1100px) {
+    .wp-danubia-servicos header.danubia-header #main-navigation .submenu-panel a {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 600px) {
+    .wp-danubia-servicos header.danubia-header>a.button.small {
+        display: none !important;
+    }
+}
+
+
+/* Base tipográfica da navegação igual à Home. */
+
+.wp-danubia-servicos header.danubia-header #main-navigation .submenu-chevron {
+    font-size: 9px;
+    line-height: 1.8;
+}
+
+.wp-danubia-servicos header.danubia-header nav {
+    font: 400 12px/1.8 "Manrope", Arial, sans-serif;
+    background: transparent;
+    border-radius: 0;
+}
+
+@media (max-width: 1100px) {
+    .wp-danubia-servicos header.danubia-header nav:not(.open) {
+        background: #f8f1eb;
+        border-radius: 0 0 18px 18px;
+    }
+}
+
+
+/* Serviços navega ao clicar no texto e mantém o submenu por hover. */
+
+.wp-danubia-servicos header.danubia-header #main-navigation summary>a.services-label {
+    display: inline-flex;
+    min-height: 0;
+    padding: 0;
+    color: inherit;
+    font: inherit;
+    pointer-events: auto !important;
+    cursor: pointer;
+}
+
+
+/* END SHARED HEADER */
+
+
+/* Acesso direto à página de Mega Hair no cartão de Serviços. */
+
+.wp-danubia-servicos .service-mega>a.mega-services-button {
+    box-sizing: border-box;
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    max-width: 100%;
+    min-height: 44px;
+    margin-top: 12px;
+    padding: 12px 16px;
+    white-space: normal;
+    text-align: left;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.wp-danubia-servicos .service-mega>a.mega-services-button>span {
+    flex-shrink: 0;
+}
+
+.wp-danubia-servicos .service-mega>a.mega-services-button:focus-visible {
+    outline: 2px solid #826653;
+    outline-offset: 4px;
+}
+
+
+/* Detalhes de leitura, navegação e acabamento */
+
+.wp-danubia-servicos header.danubia-header nav a[aria-current="page"] {
+    text-decoration: underline;
+    text-decoration-color: #a77259;
+    text-underline-offset: .38em;
+    text-decoration-thickness: 1.5px;
+}
+
+.wp-danubia-servicos :is(a,
+button,
+summary,
+video):focus-visible {
+    outline: 3px solid #864d37;
+    outline-offset: 3px;
+    box-shadow: 0 0 0 3px #fffaf4;
+}
+
+.wp-danubia-servicos main :is(h1,
+h2) {
+    text-wrap: balance;
+}
+
+.wp-danubia-servicos main p {
+    text-wrap: pretty;
+}
+
+.wp-danubia-servicos main .button:hover {
+    background-color: #704333;
+    color: #fffaf5;
+}
+
+.wp-danubia-servicos main [id] {
+    scroll-margin-top: 1.5rem;
+}
+
+.wp-danubia-servicos .team-feature h2 {
+    color: #704532;
+    max-width: 25ch;
+    margin-inline: auto;
+}
+
+.wp-danubia-servicos .team-feature figure {
+    overflow: hidden;
+    border-radius: 3px;
+}
+
+.wp-danubia-servicos .services-portrait video {
+    position: relative;
+    z-index: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .wp-danubia-servicos {
+        scroll-behavior: auto;
+    }
+    .wp-danubia-servicos * {
+        transition-duration: 0s !important;
+        animation-duration: 0s !important;
+    }
+}
+
+
+/* SERVIÇOS — acabamento full width, integrado ao rodapé.
+   Escopo exclusivo da página de serviços. */
+
+
+/* Libera os containers ancestrais do Astra e do Elementor. */
+
+body:has(.wp-danubia-servicos) :is( #page,
+#content,
+.site-content,
+.ast-container,
+#primary,
+.site-main,
+.ast-article-single,
+.entry-content,
+.elementor,
+.elementor-section,
+.elementor-container,
+.elementor-column,
+.elementor-widget-wrap,
+.e-con,
+.e-con-inner,
+.elementor-widget-html,
+.elementor-widget-container):has(.wp-danubia-servicos) {
+    box-sizing: border-box;
+    width: 100% !important;
+    max-width: none !important;
+    min-width: 0;
+    margin-inline: 0 !important;
+    padding-inline: 0 !important;
+    --content-width: 100%;
+    --container-max-width: 100%;
+    --width: 100%;
+    --padding-left: 0px;
+    --padding-right: 0px;
+}
+
+body:has(.wp-danubia-servicos) :is( #content,
+.site-content,
+.ast-container,
+#primary,
+.site-main,
+.ast-article-single,
+.entry-content,
+.elementor,
+.elementor-section,
+.elementor-container,
+.elementor-column,
+.elementor-widget-wrap,
+.e-con,
+.e-con-inner,
+.elementor-widget-html,
+.elementor-widget-container):has(.wp-danubia-servicos) {
+    margin-block: 0 !important;
+    padding-block: 0 !important;
+    --padding-top: 0px;
+    --padding-bottom: 0px;
+    --gap: 0px;
+    --row-gap: 0px;
+    --column-gap: 0px;
+}
+
+
+/* Fundo contínuo e conteúdo sem alturas artificiais. */
+
+.wp-danubia-servicos.danubia-site {
+    --services-inset: max(clamp(32px, 5vw, 80px), calc((100% - 1440px) / 2));
+    --services-panel-gutter: clamp(20px, 3vw, 48px);
+    box-sizing: border-box;
+    width: 100% !important;
+    max-width: none !important;
+    min-width: 0;
+    margin: 0 !important;
+    padding: 0 !important;
+    position: relative;
+}
+
+.wp-danubia-servicos>main#conteudo {
+    display: block;
+    width: 100%;
+    max-width: none;
+    min-width: 0;
+    height: auto;
+    min-height: 0;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+
+/* A abertura é uma única coluna, com a mídia posicionada à direita.
+   Corrige a regra genérica que voltava a dividir a abertura em duas. */
+
+.wp-danubia-servicos .hero.services-hero {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+}
+
+.wp-danubia-servicos .services-hero-copy.wrap {
+    max-width: none;
+    margin: 0;
+    min-width: 0;
+    box-sizing: border-box;
+}
+
+
+/* Mídias: mantém o enquadramento vertical e a proporção original. */
+
+.wp-danubia-servicos main img,
+.wp-danubia-servicos main video {
+    display: block;
+    max-width: 100%;
+}
+
+.wp-danubia-servicos .team-feature img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+.wp-danubia-servicos .services-portrait video {
+    display: block;
+    width: auto;
+    max-width: 100%;
+    height: 100%;
+    max-height: 100%;
+    aspect-ratio: 9 / 16;
+    object-fit: contain;
+    margin: 0 auto;
+}
+
+.wp-danubia-servicos .service-video-frame {
+    min-width: 0;
+    max-width: 100%;
+}
+
+.wp-danubia-servicos .service-video-frame video {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    aspect-ratio: 9 / 16;
+    object-fit: contain;
+}
+
+
+/* A última seção termina exatamente onde começa o rodapé. */
+
+.wp-danubia-servicos>main#conteudo>.wrap.contact-grid {
+    width: 100%;
+    max-width: none;
+    margin: 24px 0 0 !important;
+    padding-block: 24px;
+    background: var(--paper);
+}
+
+.wp-danubia-servicos>main#conteudo>.contact-grid>div {
+    min-width: 0;
+    margin-bottom: 0;
+}
+
+.wp-danubia-servicos>footer {
+    box-sizing: border-box;
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+    border-radius: 0;
+    position: relative;
+    clear: both;
+}
+
+@media (min-width: 901px) {
+    /* Cabeçalho com fundo de ponta a ponta, sem mudar o menu. */
+    .wp-danubia-servicos header.danubia-header {
+        width: 100%;
+        max-width: none;
+        margin: 0;
+        padding-inline: max(32px, calc((100% - 1136px) / 2));
+    }
+    .wp-danubia-servicos .services-hero-copy.wrap {
+        padding-inline-start: var(--services-inset);
+        padding-inline-end: calc(min(62%, 660px, 76svh) + 32px);
+    }
+    .wp-danubia-servicos .wrap.catalog {
+        width: 100%;
+        max-width: none;
+        margin: 0;
+        padding: clamp(40px, 5vw, 72px) var(--services-inset);
+    }
+    /* Foto da equipe centralizada e com largura confortável. */
+    .wp-danubia-servicos .wrap.team-feature {
+        width: 100%;
+        max-width: none;
+        padding: 0 var(--services-inset) clamp(28px, 4vw, 48px);
+    }
+    .wp-danubia-servicos .team-feature figure {
+        width: min(100%, 820px);
+    }
+    /* Mantém os painéis arredondados, com respiro lateral reduzido. */
+    .wp-danubia-servicos .wrap:is(.haircut-feature,
+    .mega-hair-feature,
+    .manicure-feature) {
+        width: calc(100% - 2 * var(--services-panel-gutter));
+        max-width: none;
+        margin: 0 auto;
+        padding: clamp(28px, 4vw, 56px) max(clamp(28px, 5vw, 80px), calc((100% - 1360px) / 2));
+        gap: clamp(28px, 5vw, 72px);
+    }
+    .wp-danubia-servicos .haircut-feature+.mega-hair-feature,
+    .wp-danubia-servicos .mega-hair-feature+.manicure-feature {
+        margin-top: clamp(20px, 3vw, 36px);
+    }
+    .wp-danubia-servicos>main#conteudo>.wrap.contact-grid {
+        grid-template-columns: minmax(0, 1.1fr) minmax(0, .8fr) minmax(0, 1.1fr);
+        padding-inline: var(--services-inset);
+    }
+    .wp-danubia-servicos>footer {
+        padding-inline: var(--services-inset);
+    }
+}
+
+
+/* Tablet: mantém texto e vídeo lado a lado quando houver espaço. */
+
+@media (min-width: 761px) and (max-width: 900px) {
+    .wp-danubia-servicos .services-portrait {
+        width: min(48%, 660px);
+    }
+    .wp-danubia-servicos .services-hero-copy.wrap {
+        padding-inline: 28px calc(min(48%, 660px) + 24px);
+    }
+    .wp-danubia-servicos .services-hero h1 {
+        font-size: clamp(50px, 8vw, 72px);
+    }
+}
+
+
+/* Celular e tablet estreito: vídeo sobre o texto, sem cortes. */
+
+@media (max-width: 760px) {
+    .wp-danubia-servicos .hero.services-hero {
+        min-height: 0;
+    }
+    .wp-danubia-servicos .services-hero-copy.wrap {
+        grid-row: 2;
+        grid-column: 1;
+        padding-block: 12px 40px;
+    }
+    .wp-danubia-servicos .services-portrait {
+        position: relative;
+        inset: auto;
+        grid-row: 1;
+        grid-column: 1;
+        width: 100%;
+        height: clamp(205px, calc(100svh - 340px), 440px);
+    }
+    .wp-danubia-servicos .services-portrait::after {
+        background: linear-gradient(0deg, #332620, transparent 16%);
+    }
+    .wp-danubia-servicos .services-hero h1 {
+        font-size: clamp(42px, 11vw, 64px);
+    }
+}
+
+@media (max-width: 600px) {
+    .wp-danubia-servicos>main#conteudo>.wrap.contact-grid {
+        margin-top: 20px !important;
+        padding-block: 24px;
+    }
+    .wp-danubia-servicos .wrap:is(.haircut-feature,
+    .mega-hair-feature,
+    .manicure-feature) {
+        margin-bottom: 0;
+    }
+    .wp-danubia-servicos .haircut-feature+.mega-hair-feature,
+    .wp-danubia-servicos .mega-hair-feature+.manicure-feature {
+        margin-top: 24px;
+    }
+}
+
+
+/* SERVIÇOS — acabamento discreto, seguindo a página de contato.
+   Adicionar ao final de servicos-final.css. Sem mudanças no HTML ou JS. */
+
+.wp-danubia-servicos>main#conteudo>.wrap.contact-grid {
+    background: var(--nude);
+    border-radius: 28px 16px 0 0;
+    margin-bottom: 0 !important;
+    padding-block: 28px 24px;
+}
+
+.wp-danubia-servicos>main#conteudo>.contact-grid address {
+    margin: 0;
+}
+
+.wp-danubia-servicos>footer {
+    margin: 0 !important;
+    border-radius: 0;
+}
+
+@media (min-width: 901px) {
+    .wp-danubia-servicos.danubia-site {
+        --services-inset: max(clamp(32px, 6vw, 96px), calc((100% - 1360px) / 2));
+    }
+    .wp-danubia-servicos .wrap.catalog {
+        padding-block: clamp(36px, 4vw, 56px);
+    }
+    .wp-danubia-servicos .wrap.team-feature {
+        padding-bottom: clamp(28px, 3vw, 40px);
+    }
+    .wp-danubia-servicos .wrap:is(.haircut-feature,
+    .mega-hair-feature,
+    .manicure-feature) {
+        padding-block: clamp(28px, 3.5vw, 48px);
+    }
+    .wp-danubia-servicos .haircut-feature+.mega-hair-feature,
+    .wp-danubia-servicos .mega-hair-feature+.manicure-feature {
+        margin-top: clamp(24px, 2.5vw, 36px);
+    }
+    .wp-danubia-servicos>main#conteudo>.wrap.contact-grid {
+        margin-top: 24px !important;
+        padding-inline: var(--services-inset);
+        border-radius: 36px 18px 0 0;
+    }
+}
+
+@media (max-width: 600px) {
+    .wp-danubia-servicos>main#conteudo>.wrap.contact-grid {
+        padding-block: 24px;
+        border-radius: 22px 12px 0 0;
+    }
+}
+
+
+/* ESPAÇO DANÚBIA SANTOS — SERVIÇOS
+   Acabamento do rodapé, restrito a esta página. */
+
+
+/* Evita que um container do tema recorte o final da página. */
+
+body:has(.wp-danubia-servicos) :is( #page,
+#content,
+.site-content,
+.ast-container,
+#primary,
+.site-main,
+.ast-article-single,
+.entry-content,
+.elementor,
+.elementor-section,
+.elementor-container,
+.elementor-column,
+.elementor-widget-wrap,
+.e-con,
+.e-con-inner,
+.elementor-widget-html,
+.elementor-widget-container):has(.wp-danubia-servicos) {
+    box-sizing: border-box;
+    width: 100% !important;
+    max-width: none !important;
+    min-width: 0;
+    height: auto !important;
+    max-height: none !important;
+    overflow: visible !important;
+    margin-inline: 0 !important;
+    padding-inline: 0 !important;
+}
+
+.wp-danubia-servicos.danubia-site {
+    display: block;
+    height: auto !important;
+    max-height: none !important;
+    min-height: 0;
+    overflow: visible !important;
+    --services-footer-inset: max(clamp(24px, 6vw, 96px), calc((100% - 1360px) / 2));
+}
+
+.wp-danubia-servicos.danubia-site>main#conteudo {
+    display: block;
+    height: auto !important;
+    max-height: none !important;
+    min-height: 0 !important;
+    overflow: visible !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+
+/* A faixa de contato mantém o nude original e termina junto ao rodapé. */
+
+.wp-danubia-servicos.danubia-site>main#conteudo>.wrap.contact-grid {
+    box-sizing: border-box;
+    width: 100% !important;
+    max-width: none !important;
+    height: auto;
+    margin: 24px 0 0 !important;
+    padding: 30px var(--services-footer-inset) 28px;
+    background: var(--nude, #eee3da);
+    border-radius: 32px 18px 0 0;
+    align-items: start;
+}
+
+
+/* Rodapé: três áreas completas, sem altura fixa ou recorte. */
+
+.wp-danubia-servicos.danubia-site>footer {
+    box-sizing: border-box !important;
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1fr);
+    align-items: center;
+    justify-items: stretch;
+    gap: 16px 24px;
+    position: relative !important;
+    inset: auto !important;
+    float: none;
+    clear: both;
+    width: 100% !important;
+    max-width: none !important;
+    min-width: 0;
+    height: auto !important;
+    max-height: none !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 24px var(--services-footer-inset) !important;
+    border: 0;
+    border-radius: 0 !important;
+    overflow: visible !important;
+    visibility: visible;
+    opacity: 1;
+    background: var(--ink, #211c19) !important;
+    color: var(--paper, #faf6f2) !important;
+    font: 400 11px/1.65 Manrope, Arial, sans-serif;
+    letter-spacing: .5px;
+}
+
+.wp-danubia-servicos.danubia-site>footer>* {
+    min-width: 0;
+    max-width: 100%;
+    height: auto;
+    margin: 0 !important;
+    overflow: visible;
+    overflow-wrap: anywhere;
+    white-space: normal;
+    visibility: visible;
+    opacity: 1;
+}
+
+.wp-danubia-servicos.danubia-site>footer>.footer-brand {
+    display: block !important;
+    color: inherit;
+    justify-self: start;
+    text-align: left;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1.1px;
+}
+
+.wp-danubia-servicos.danubia-site>footer>.footer-credits {
+    display: grid !important;
+    gap: 2px;
+    justify-items: center;
+    text-align: center;
+}
+
+.wp-danubia-servicos.danubia-site>footer a {
+    box-sizing: border-box;
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    min-width: 0;
+    max-width: 100%;
+    min-height: 44px;
+    height: auto !important;
+    padding: 4px 0;
+    margin: 0 !important;
+    color: var(--paper, #faf6f2) !important;
+    font: inherit;
+    white-space: normal !important;
+    overflow-wrap: anywhere;
+    text-decoration: none;
+    visibility: visible;
+    opacity: 1;
+}
+
+.wp-danubia-servicos.danubia-site>footer .privacy-link {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.wp-danubia-servicos.danubia-site>footer>a:last-child {
+    justify-self: end;
+    text-align: right;
+}
+
+.wp-danubia-servicos.danubia-site>footer a:hover {
+    color: #e8d1bf !important;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+.wp-danubia-servicos.danubia-site>footer a:focus-visible {
+    outline: 2px solid #e8d1bf;
+    outline-offset: 3px;
+}
+
+@media (max-width: 760px) {
+    .wp-danubia-servicos.danubia-site {
+        --services-footer-inset: 22px;
+    }
+    .wp-danubia-servicos.danubia-site>main#conteudo>.wrap.contact-grid {
+        margin-top: 24px !important;
+        padding-block: 24px;
+        border-radius: 22px 12px 0 0;
+    }
+    .wp-danubia-servicos.danubia-site>footer {
+        grid-template-columns: minmax(0, 1fr);
+        justify-items: center;
+        text-align: center;
+        gap: 8px;
+        padding-block: 24px !important;
+    }
+    .wp-danubia-servicos.danubia-site>footer>.footer-brand,
+    .wp-danubia-servicos.danubia-site>footer>a:last-child {
+        justify-self: center;
+        text-align: center;
+    }
+}
+
+
+
+.wp-danubia-servicos #services-hero-title {
+    color: #fffaf4 !important;
+}
+</style>
+<div class="wp-danubia-servicos danubia-site" data-danubia-page="servicos">
+    <a class="skip" href="#conteudo">Ir para o conteúdo</a>
+    <header class="danubia-header">
+        <a class="brand" href="https://espacodanubiasantos.com.br/" aria-label="Espaço Danúbia Santos, início"><img width="1946" height="808" src="https://espacodanubiasantos.com.br/wp-content/uploads/2026/10/danubia_semfundo-1.png" alt="Danúbia Santos — studio de beleza">
+        </a>
+        <nav id="main-navigation" aria-label="Menu principal"><a href="https://espacodanubiasantos.com.br/">Home</a>
+            <div class="nav-services">
+                <details class="nav-disclosure">
+                    <summary aria-label="Ver opções de Serviços">
+                        <a aria-current="page" class="services-label" href="https://espacodanubiasantos.com.br/servicos/">Serviços</a>
+                        <span class="submenu-chevron" aria-hidden="true">⌄</span>
+                    </summary>
+                    <div class="submenu-panel">
+                        <a class="submenu-link" href="https://espacodanubiasantos.com.br/servicos/#servicos">Todos os serviços</a>
+                        <a class="submenu-link submenu-featured" href="https://espacodanubiasantos.com.br/mega-hair/">Mega Hair</a>
+                    </div>
+                </details>
+            </div><a href="https://espacodanubiasantos.com.br/contato/">Contato</a></nav><a class="button small" href="https://wa.me/5531996076469" target="_blank" rel="noopener">Agende seu horário</a>
+        <button class="menu" type="button" aria-controls="main-navigation" aria-label="Abrir menu" aria-expanded="false">☰</button>
+    </header>
+    <main id="conteudo">
+        <section class="hero services-hero" aria-labelledby="services-hero-title">
+            <div class="services-hero-copy wrap">
+                <p class="eyebrow">ESPAÇO DANÚBIA SANTOS</p>
+                <h1 id="services-hero-title">Nossos<br><em>serviços.</em></h1>
+                <p class="intro">Um tempo para cuidar de você.</p>
+                <div class="services-hero-actions">
+                    <a class="button hero-booking" href="https://wa.me/5531996076469?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener" aria-label="Agende seu horário pelo WhatsApp">Agende seu horário</a>
+                    <a class="services-catalog-link" href="#servicos">Ver serviços <span aria-hidden="true">↓</span></a>
+                </div>
+            </div>
+            <figure class="services-portrait">
+                <!-- VÍDEO: URL do MP4 preservada. Se tiver uma capa válida na biblioteca de mídia, adicione poster com a URL real ao elemento video. -->
+                <video controls="" aria-label="Danúbia finalizando o cabelo de uma cliente no salão" data-playback-rate="0.7" muted="" playsinline="" loop="" preload="metadata">
+                <source src="https://espacodanubiasantos.com.br/wp-content/uploads/2026/12/danubia_arrumandocabelo.mp4" type="video/mp4">
+              </video>
+            </figure>
+        </section>
+        <section class="catalog wrap" id="servicos" aria-labelledby="services-title">
+            <div class="section-heading">
+                <h2 id="services-title">Escolha seu <em>cuidado.</em></h2>
+            </div>
+            <div class="service-grid">
+                <article id="mega-hair" class="service service-mega">
+                    <div>
+                        <h3><a href="https://espacodanubiasantos.com.br/mega-hair/">Mega hair</a></h3>
+                    </div>
+                    <p>Alongamento, volume e preenchimento de pontas. Conheça as possibilidades para o seu cabelo.</p>
+                    <a class="button mega-services-button" href="https://espacodanubiasantos.com.br/mega-hair/">Conheça o Mega Hair</a></article>
+                <article id="cabelos" class="service service-hair">
+                    <div>
+                        <h3><a class="catalog-detail-link" href="https://wa.me/5531996076469?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20mais%20e%20agendar%3A%20Cabelos." target="_blank" rel="noopener" aria-label="Consultar Cabelos pelo WhatsApp">Cabelos</a></h3>
+                    </div>
+                    <ul class="hair-list" aria-label="Serviços de cabelo">
+                        <li id="corte-feminino">Corte feminino</li>
+                        <li id="corte-masculino"><a class="catalog-detail-link" href="#cortes-masculinos">Corte masculino <span aria-hidden="true">↓</span></a></li>
+                        <li id="corte-infantil">Corte infantil</li>
+                        <li id="escova">Escova</li>
+                        <li id="hidratacao">Hidratação</li>
+                        <li id="luzes-e-mechas">Luzes e mechas</li>
+                        <li id="coloracao">Coloração</li>
+                        <li><a href="https://espacodanubiasantos.com.br/mega-hair/">Mega hair</a></li>
+                        <li id="penteados">Penteados</li>
+                    </ul>
+                </article>
+                <article id="maquiagem" class="service">
+                    <div>
+                        <h3><a class="catalog-detail-link" href="https://wa.me/5531996076469?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20mais%20e%20agendar%3A%20Maquiagem." target="_blank" rel="noopener" aria-label="Consultar Maquiagem pelo WhatsApp">Maquiagem</a></h3>
+                    </div>
+                </article>
+                <article id="manicure-pedicure" class="service">
+                    <div>
+                        <h3><a class="catalog-detail-link" href="#espaco-manicure">Manicure &amp; Pedicure <span aria-hidden="true">↓</span></a></h3><a class="catalog-booking-link" href="https://wa.me/5531996076469?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20mais%20e%20agendar%3A%20Manicure%20%26%20Pedicure."
+                            target="_blank" rel="noopener" aria-label="Consultar Manicure &amp; Pedicure pelo WhatsApp">Agendar</a></div>
+                </article>
+                <article id="estetica-depilacao" class="service">
+                    <div>
+                        <h3><a class="catalog-detail-link" href="https://wa.me/5531996076469?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20mais%20e%20agendar%3A%20Est%C3%A9tica%20%26%20Depila%C3%A7%C3%A3o." target="_blank" rel="noopener" aria-label="Consultar Estética &amp; Depilação pelo WhatsApp">Estética &amp; Depilação</a></h3>
+                    </div>
+                </article>
+                <article id="podologia" class="service">
+                    <div>
+                        <h3><a class="catalog-detail-link" href="https://wa.me/5531996076469?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20mais%20e%20agendar%3A%20Podologia." target="_blank" rel="noopener" aria-label="Consultar Podologia pelo WhatsApp">Podologia</a></h3>
+                    </div>
+                </article>
+                <article class="service" id="design-de-sobrancelhas">
+                    <div>
+                        <h3><a class="catalog-detail-link" href="https://wa.me/5531996076469?text=Ol%C3%A1%21%20Quero%20saber%20mais%20e%20agendar%3A%20Design%20de%20sobrancelhas." target="_blank" rel="noopener" aria-label="Consultar Design de sobrancelhas pelo WhatsApp">Design de sobrancelhas</a></h3>
+
+                    </div>
+                </article>
+                <article class="service" id="micropigmentacao">
+                    <div>
+                        <h3><a class="catalog-detail-link" href="https://wa.me/5531996076469?text=Ol%C3%A1%21%20Quero%20saber%20mais%20e%20agendar%3A%20Micropigmenta%C3%A7%C3%A3o." target="_blank" rel="noopener" aria-label="Consultar Micropigmentação pelo WhatsApp">Micropigmentação</a></h3>
+
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="wrap team-feature" id="equipe" aria-labelledby="team-feature-title">
+            <h2 id="team-feature-title">Uma equipe especializada, pronta para receber você.</h2>
+            <figure>
+                <!-- IMAGEM: URL real preservada; srcset incompleto removido. -->
+                <img src="https://espacodanubiasantos.com.br/wp-content/uploads/2026/12/equipe-danubia-1280.webp" width="640" height="334" alt="Equipe reunida no salão, atrás da fita de inauguração" loading="lazy" decoding="async">
+                <figcaption>Equipe Danúbia Santos Studio</figcaption>
+            </figure>
+            <a class="text-link" href="https://www.instagram.com/studiodebelezadanubia/" target="_blank" rel="noopener">Visite nosso Instagram</a>
+        </section>
+
+        <section class="wrap haircut-feature" id="cortes-masculinos" aria-labelledby="haircut-feature-title">
+            <div class="haircut-feature-copy">
+                <h2 id="haircut-feature-title">Cortes <em>masculinos.</em></h2>
+                <p>Um corte pensado para o seu estilo e para o seu dia a dia.</p>
+                <a class="button" href="https://wa.me/5531996076469?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20um%20corte%20masculino." target="_blank" rel="noopener">Agende seu corte</a>
+            </div>
+            <figure class="service-video-frame haircut-media">
+                <!-- VÍDEO: URL do MP4 preservada. Se tiver uma capa válida na biblioteca de mídia, adicione poster com a URL real ao elemento video. -->
+                <video controls="" class="haircut-video" aria-label="Demonstração de corte masculino" data-playback-rate="1" data-defer-playback="" muted="" playsinline="" loop="" preload="none">
+                <source src="https://espacodanubiasantos.com.br/wp-content/uploads/2026/12/corte_masculino.mp4" type="video/mp4">
+              </video>
+            </figure>
+        </section>
+
+        <section class="wrap mega-hair-feature" id="mega-hair-em-video" aria-labelledby="mega-hair-feature-title">
+            <div>
+                <h2 id="mega-hair-feature-title">Mega hair <em>em movimento.</em></h2>
+                <p class="service-feature-intro">Da aplicação das mechas ao acabamento, veja de perto como os fios ganham comprimento e movimento.</p>
+                <a class="button" href="https://espacodanubiasantos.com.br/mega-hair/">Veja as opções de Mega Hair</a>
+            </div>
+            <figure class="service-video-frame mega-hair-media">
+                <!-- VÍDEO: URL do MP4 preservada. Se tiver uma capa válida na biblioteca de mídia, adicione poster com a URL real ao elemento video. -->
+                <video controls="" aria-label="Demonstração da aplicação e do acabamento de mega hair" data-playback-rate="1" data-defer-playback="" muted="" playsinline="" loop="" preload="none" width="576" height="1024">
+                <source src="https://espacodanubiasantos.com.br/wp-content/uploads/2026/12/video_megahair2.mp4" type="video/mp4">
+              </video>
+            </figure>
+        </section>
+
+        <section class="wrap manicure-feature" id="espaco-manicure" aria-labelledby="manicure-feature-title">
+            <div class="manicure-feature-copy">
+                <p class="eyebrow">MANICURE &amp; PEDICURE</p>
+                <h2 id="manicure-feature-title">Um espaço para <em>relaxar.</em></h2>
+                <p class="manicure-feature-intro">Reserve um tempo para você e acomode-se enquanto cuidamos das suas mãos e dos seus pés.</p>
+                <a class="button" href="https://wa.me/5531996076469?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20Manicure%20e%20Pedicure." target="_blank" rel="noopener" aria-label="Agende seu momento de manicure e pedicure pelo WhatsApp">Agende seu momento</a>
+            </div>
+            <figure class="service-video-frame manicure-media">
+                <!-- VÍDEO: URL do MP4 preservada. Se tiver uma capa válida na biblioteca de mídia, adicione poster com a URL real ao elemento video. -->
+                <video controls="" class="manicure-video" aria-label="Espaço de manicure e pedicure" data-playback-rate="0.8" data-defer-playback="" muted="" playsinline="" loop="" preload="none">
+                <source src="https://espacodanubiasantos.com.br/wp-content/uploads/2026/12/espaco_manicure.mp4" type="video/mp4">
+              </video>
+            </figure>
+        </section>
+
+        <section class="wrap contact-grid" id="contato" aria-label="Endereço e contatos">
+            <div>
+                <p class="eyebrow">VENHA NOS VISITAR</p><address>Rua Grão Mogol, 1227 e 1231<br>Sion · Belo Horizonte, MG</address><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Gr%C3%A3o+Mogol+1227+Sion+Belo+Horizonte" target="_blank"
+                    rel="noopener">Como chegar</a></div>
+            <div>
+                <p class="eyebrow">WHATSAPP</p><a class="text-link" href="https://wa.me/5531996076469" target="_blank" rel="noopener">(31) 99607-6469</a></div>
+            <div>
+                <p class="eyebrow">NOSSO INSTAGRAM</p><a class="text-link" href="https://www.instagram.com/studiodebelezadanubia/" target="_blank" rel="noopener">@studiodebelezadanubia</a></div>
+        </section>
+    </main>
+    <footer><span class="footer-brand">ESPAÇO DANÚBIA SANTOS</span>
+        <div class="footer-credits">
+            <a href="https://www.mapin360.com" target="_blank" rel="noopener">Criado por MAPIN 360º</a>
+            <a class="privacy-link" href="https://espacodanubiasantos.com.br/politica-de-privacidade/">Política de Privacidade</a>
+        </div>
+        <a href="https://espacodanubiasantos.com.br/">Voltar para Home ↑</a></footer>
+</div>
+<script>
+(() => {
+    "use strict";
+
+    function initDanubia() {
+        const root = document.querySelector(".wp-danubia-servicos");
+        if (!root || root.dataset.wpDanubiaReady) return;
+        root.dataset.wpDanubiaReady = "true";
+
+        const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
+        const connection = navigator.connection || navigator.mozConnection || navigator.webkitConnection;
+        const animations = new Set();
+        const listen = (target, handler) => {
+            if (target && typeof target.addEventListener === "function") target.addEventListener("change", handler);
+            else if (target && typeof target.addListener === "function") target.addListener(handler);
+        };
+        const canAutoPlay = () => !motion.matches && !connection ?.saveData && !/^(slow-2g|2g)$/.test(connection ?.effectiveType || "");
+
+        // MÍDIA: prepara somente os vídeos próximos da tela; reproduz os visíveis.
+        const states = new Map();
+        const videos = [...root.querySelectorAll("video")];
+
+        function prepare(video, state) {
+            if (state.prepared || document.hidden || !canAutoPlay()) return;
+            state.prepared = true;
+            video.preload = "auto";
+            // Inicia a seleção do recurso se o navegador ainda não iniciou a leitura.
+            // Nunca reinicia um vídeo que já está carregando ou reproduzindo.
+            if (video.paused && !state.pending && video.readyState === 0 &&
+                (video.networkState === 0 || video.networkState === 1)) {
+                video.load();
+            }
+        }
+
+        function suspend(video, state) {
+            if (!video.paused) {
+                state.internalPauses++;
+                video.pause();
+            }
+        }
+
+        function update(video, state) {
+            if (document.hidden || !state.visible) {
+                suspend(video, state);
+                return;
+            }
+            // Respeita a pausa manual, economia de dados e preferência de movimento.
+            if (!canAutoPlay() || state.manualPause || state.pending || state.blocked || !video.paused) return;
+            prepare(video, state);
+            state.pending = true;
+            const attempt = video.play();
+            Promise.resolve(attempt).catch((error) => {
+                // Uma pausa por rolagem pode interromper uma tentativa de reprodução.
+                if (error ?.name !== "AbortError") state.blocked = true;
+            }).finally(() => {
+                state.pending = false;
+                if (!state.visible || document.hidden) suspend(video, state);
+            });
+        }
+
+        videos.forEach((video) => {
+            const opening = !!video.closest(".services-portrait");
+            const rate = Number(video.dataset.playbackRate || 1);
+            const state = { opening, near: opening, visible: false, prepared: false, manualPause: false, internalPauses: 0, pending: false, blocked: false };
+            states.set(video, state);
+            if (Number.isFinite(rate) && rate > 0) {
+                video.defaultPlaybackRate = rate;
+                video.playbackRate = rate;
+            }
+            video.addEventListener("pause", () => {
+                if (state.internalPauses > 0) { state.internalPauses--; return; }
+                if (state.visible && !document.hidden && !video.ended) state.manualPause = true;
+            });
+            video.addEventListener("play", () => {
+                state.manualPause = false;
+                state.blocked = false;
+                // Preserva a reprodução iniciada manualmente, inclusive com economia de dados.
+                if (document.hidden) suspend(video, state);
+            });
+            if (opening) prepare(video, state);
+        });
+
+        if ("IntersectionObserver" in window) {
+            const nearObserver = new IntersectionObserver((entries) => {
+                entries.forEach(({ target, isIntersecting }) => {
+                    const state = states.get(target);
+                    state.near = isIntersecting || state.opening;
+                    if (state.near) prepare(target, state);
+                });
+            }, { rootMargin: "600px 0px", threshold: 0 });
+            const playObserver = new IntersectionObserver((entries) => {
+                entries.forEach((entry) => {
+                    const state = states.get(entry.target);
+                    state.visible = entry.isIntersecting && entry.intersectionRatio >= 0.1;
+                    if (!state.visible) state.blocked = false;
+                    update(entry.target, state);
+                });
+            }, { threshold: [0, 0.1] });
+            videos.forEach((video) => {
+                nearObserver.observe(video);
+                playObserver.observe(video);
+            });
+        } else {
+            // Compatibilidade: sem observador, apenas a abertura tem reprodução automática.
+            videos.forEach((video) => {
+                const state = states.get(video);
+                state.visible = state.opening;
+                if (state.opening) update(video, state);
+            });
+        }
+
+        document.addEventListener("visibilitychange", () => {
+            states.forEach((state, video) => {
+                if (!document.hidden && state.near) prepare(video, state);
+                if ("IntersectionObserver" in window || state.opening) update(video, state);
+                else if (document.hidden) suspend(video, state);
+            });
+        });
+
+        function refreshMedia() {
+            states.forEach((state, video) => {
+                if (!canAutoPlay()) suspend(video, state);
+                else {
+                    if (state.near) prepare(video, state);
+                    if ("IntersectionObserver" in window || state.opening) update(video, state);
+                }
+            });
+        }
+        listen(motion, refreshMedia);
+        listen(connection, refreshMedia);
+
+        // Animações e menu originais.
+        function enter(element, distance = 10, duration = 480) {
+            if (motion.matches || typeof element.animate !== "function") return;
+            const animation = element.animate([
+                { opacity: 0, transform: `translateY(${distance}px)` },
+                { opacity: 1, transform: "translateY(0)" }
+            ], { duration, easing: "cubic-bezier(.2,.65,.3,1)" });
+            animations.add(animation);
+            animation.finished.then(() => animations.delete(animation), () => animations.delete(animation));
+            return animation;
+        }
+        const menu = root.querySelector(".menu");
+        const nav = root.querySelector("#main-navigation");
+        if (menu && nav) {
+            let menuAnimation;
+
+            function setMenu(open) {
+                menuAnimation ?.cancel();
+                nav.classList.toggle("open", open);
+                menu.setAttribute("aria-expanded", String(open));
+                menu.setAttribute("aria-label", open ? "Fechar menu" : "Abrir menu");
+                menu.textContent = open ? "×" : "☰";
+                if (open) menuAnimation = enter(nav, 4, 220);
+            }
+            menu.addEventListener("click", () => setMenu(menu.getAttribute("aria-expanded") !== "true"));
+            nav.addEventListener("click", (event) => {
+                if (event.target.closest("a")) setTimeout(() => setMenu(false), 0);
+            });
+            document.addEventListener("keydown", (event) => {
+                if (event.key === "Escape" && menu.getAttribute("aria-expanded") === "true") {
+                    setMenu(false);
+                    menu.focus();
+                }
+            });
+            document.addEventListener("click", (event) => {
+                if (!nav.contains(event.target) && !menu.contains(event.target)) setMenu(false);
+            });
+            listen(window.matchMedia("(max-width: 1100px)"), () => setMenu(false));
+            root.classList.add("js");
+        }
+        let observer;
+        if (!motion.matches && "IntersectionObserver" in window) {
+            observer = new IntersectionObserver((entries) => {
+                entries.forEach((entry) => {
+                    if (!entry.isIntersecting) return;
+                    observer.unobserve(entry.target);
+                    enter(entry.target);
+                });
+            }, { threshold: 0.08 });
+            root.querySelectorAll(".section-heading, .service, .contact-grid > div, .contact-heading, .contact-card")
+                .forEach((element) => observer.observe(element));
+        }
+        listen(motion, (event) => {
+            if (!event.matches) return;
+            observer ?.disconnect();
+            animations.forEach((animation) => animation.cancel());
+            animations.clear();
+        });
+
+        // Submenu original: hover e teclado no desktop; lista aberta no mobile.
+        const mobile = window.matchMedia("(max-width: 1100px)");
+        root.querySelectorAll(".nav-disclosure").forEach((details) => {
+            if (details.dataset.submenuReady) return;
+            const summary = details.querySelector("summary");
+            if (!summary) return;
+            details.dataset.submenuReady = "true";
+            const close = () => { details.open = mobile.matches; };
+            close();
+            listen(mobile, close);
+            details.addEventListener("pointerenter", (event) => {
+                if (!mobile.matches && event.pointerType !== "touch") details.open = true;
+            });
+            details.addEventListener("pointerleave", () => {
+                if (!mobile.matches && !details.contains(document.activeElement)) close();
+            });
+            details.addEventListener("focusin", () => { details.open = true; });
+            details.addEventListener("focusout", (event) => {
+                if (!details.contains(event.relatedTarget)) close();
+            });
+            summary.addEventListener("click", (event) => {
+                if (event.target.closest("a[href]")) return;
+                event.preventDefault();
+                details.open = true;
+            });
+            details.addEventListener("toggle", () => {
+                if (mobile.matches && !details.open) details.open = true;
+            });
+            details.addEventListener("keydown", (event) => {
+                if (event.key === "Escape" && !mobile.matches) {
+                    event.stopPropagation();
+                    summary.focus();
+                    details.open = false;
+                }
+            });
+            details.addEventListener("click", (event) => {
+                if (event.target.closest("a")) setTimeout(close, 0);
+            });
+            document.addEventListener("click", (event) => {
+                if (!details.contains(event.target)) close();
+            });
+        });
+    }
+    if (document.readyState === "loading") {
+        document.addEventListener("DOMContentLoaded", initDanubia, { once: true });
+    } else {
+        initDanubia();
+    }
+})();
+
+</script>
